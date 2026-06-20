@@ -1,0 +1,1199 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2027 EBS 수능특강 영어 · 지문 분석 노트</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Lora:ital,wght@0,400;0,500;0,600;1,400&family=Noto+Serif+KR:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#FBFAF6;
+  --paper:#FFFFFF;
+  --ink:#2C3038;
+  --navy:#41506B;
+  --navy-soft:#6A7488;
+  --olive:#6E7358;
+  --rose:#A87C86;
+  --violet:#8B7BA8;
+  --ko:#9A9488;
+  --hair:#E7E3D9;
+  --hair-strong:#D8D3C6;
+}
+*{box-sizing:border-box;}
+html{-webkit-text-size-adjust:100%;}
+body{
+  margin:0; background:var(--bg); color:var(--ink);
+  font-family:"Lora",Georgia,serif;
+  line-height:1.6; padding:0 18px;
+}
+.wrap{max-width:840px; margin:0 auto;}
+
+/* ---------- 표지 ---------- */
+.cover{padding:64px 0 40px; border-bottom:1px solid var(--hair-strong);}
+.cover .tag{
+  font-family:"Lora",serif; font-style:italic; font-size:15px;
+  color:var(--olive); letter-spacing:.06em; margin-bottom:18px;
+}
+.cover h1{
+  font-family:"Fraunces",serif; font-weight:500;
+  font-size:clamp(30px,6vw,46px); line-height:1.12; margin:0 0 14px;
+  color:var(--navy); letter-spacing:-.01em;
+}
+.cover h1 em{font-style:italic; color:var(--rose);}
+.cover .sub{
+  font-family:"Noto Serif KR",serif; font-weight:300;
+  font-size:15px; color:#7d7a72; max-width:60ch;
+}
+.cover .meta{
+  margin-top:26px; display:flex; gap:26px; flex-wrap:wrap;
+  font-family:"Noto Serif KR",serif; font-size:13px; color:#8c887e;
+}
+.cover .meta b{color:var(--navy); font-weight:500;}
+
+/* ---------- 목차 ---------- */
+.toc{padding:34px 0 10px;}
+.toc h3{
+  font-family:"Fraunces",serif; font-weight:500; font-size:20px;
+  color:var(--navy); margin:0 0 4px; letter-spacing:.02em;
+}
+.toc .toc-cap{font-family:"Noto Serif KR",serif; font-size:12px; color:#a39e93; margin-bottom:18px;}
+.toc-row{
+  display:grid; grid-template-columns:88px 1fr 30px; align-items:baseline;
+  gap:14px; padding:8px 0; border-bottom:1px solid var(--hair);
+  text-decoration:none; color:inherit;
+}
+.toc-row:hover .toc-title{color:var(--navy);}
+.toc-num{
+  font-family:"Lora",serif; font-size:12.5px; font-weight:600;
+  letter-spacing:.02em;
+}
+.toc-title{font-family:"Noto Serif KR",serif; font-size:14px; font-weight:400; color:#46443e;}
+.toc-page{font-family:"Fraunces",serif; font-size:13px; color:#b8b3a7; text-align:right;}
+
+/* ---------- 지문 ---------- */
+.passage{padding:46px 0 30px; border-top:1px solid var(--hair-strong);}
+.passage:first-of-type{border-top:none;}
+.p-head{
+  display:grid; grid-template-columns:auto 1fr auto; align-items:flex-start;
+  gap:18px; margin-bottom:26px;
+}
+.badge{
+  display:flex; flex-direction:column; align-items:center; justify-content:center;
+  width:52px; min-height:60px; border-radius:3px; padding:7px 0;
+  color:#fff; line-height:1;
+}
+.badge .b-top{font-family:"Fraunces",serif; font-size:20px; font-weight:600;}
+.badge .b-bot{font-family:"Fraunces",serif; font-size:14px; font-weight:500; opacity:.9; margin-top:4px;}
+.badge i{font-style:normal; font-size:9px; font-family:"Noto Serif KR",serif; margin-left:1px; font-weight:300;}
+.badge.s-main{background:var(--navy);}  .toc-num.s-main, .p-eyebrow.s-main{color:var(--navy);}
+.badge.s-t1{background:var(--olive);}   .toc-num.s-t1, .p-eyebrow.s-t1{color:var(--olive);}
+.badge.s-t2{background:var(--rose);}    .toc-num.s-t2, .p-eyebrow.s-t2{color:var(--rose);}
+.badge.s-t3{background:var(--violet);}  .toc-num.s-t3, .p-eyebrow.s-t3{color:var(--violet);}
+
+.p-eyebrow{
+  font-family:"Lora",serif; font-style:italic; font-size:12px;
+  letter-spacing:.05em; margin-bottom:5px;
+}
+.p-title{
+  font-family:"Noto Serif KR",serif; font-weight:600; font-size:21px;
+  color:var(--ink); margin:0 0 12px; line-height:1.3; letter-spacing:-.01em;
+}
+.kw-row{display:flex; flex-wrap:wrap; gap:6px;}
+.kw{
+  font-family:"Lora",serif; font-size:11px; color:#7a766c;
+  border:1px solid var(--hair-strong); border-radius:20px;
+  padding:2px 10px; background:#fdfcf9;
+}
+.p-index{
+  font-family:"Fraunces",serif; font-size:30px; font-weight:400;
+  color:#e0dccf; line-height:1;
+}
+
+/* 본문 2단 */
+.body{margin-top:8px;}
+.sent{
+  display:grid; grid-template-columns:1.5fr 1fr; gap:22px;
+  padding:11px 0; border-bottom:1px solid var(--hair);
+  break-inside:avoid; page-break-inside:avoid;
+}
+.sent:last-child{border-bottom:none;}
+.en{
+  font-family:"Lora",serif; font-size:15.5px; line-height:1.66;
+  color:var(--ink); margin:0; letter-spacing:.001em;
+}
+.ko{
+  font-family:"Noto Serif KR",serif; font-weight:300; font-size:12.5px;
+  line-height:1.62; color:var(--ko); margin:0;
+  padding-left:20px; border-left:1px solid var(--hair);
+}
+
+.footnote{
+  font-family:"Lora",serif; font-style:italic; font-size:12px;
+  color:#9c988d; margin:16px 0 0; text-align:right;
+}
+
+/* 어휘 */
+.vocab{
+  margin-top:22px; background:#FAF8F2; border:1px solid var(--hair);
+  border-radius:5px; padding:16px 18px 18px;
+}
+.vocab-label{
+  font-family:"Lora",serif; font-size:11px; font-weight:600; letter-spacing:.12em;
+  text-transform:uppercase; color:var(--olive); margin-bottom:11px;
+}
+.vocab-grid{
+  display:grid; grid-template-columns:repeat(2,1fr); gap:5px 26px;
+}
+.v-item{display:flex; gap:8px; align-items:baseline; font-size:12.5px; line-height:1.5;}
+.v-word{font-family:"Lora",serif; font-weight:600; color:#4b4a44; white-space:nowrap;}
+.v-word::after{content:""; }
+.v-mean{font-family:"Noto Serif KR",serif; font-weight:300; color:#8a867c; font-size:11.5px;}
+
+footer{
+  text-align:center; padding:36px 0 50px; color:#b3aea2;
+  font-family:"Lora",serif; font-style:italic; font-size:12px;
+  border-top:1px solid var(--hair-strong); margin-top:30px;
+}
+
+/* ---------- 모바일 ---------- */
+@media (max-width:620px){
+  .sent{grid-template-columns:1fr; gap:7px;}
+  .ko{padding-left:12px; border-left:2px solid var(--hair);}
+  .vocab-grid{grid-template-columns:1fr;}
+  .toc-row{grid-template-columns:74px 1fr 24px;}
+  .p-index{display:none;}
+}
+
+/* ---------- 인쇄 ---------- */
+@media print{
+  @page{size:A4; margin:14mm 14mm 12mm;}
+  body{background:#fff; padding:0; font-size:10.5pt;}
+  .wrap{max-width:none;}
+  .cover{padding:0 0 16pt;}
+  .toc{page-break-after:always;}
+  .passage{page-break-before:always; padding:0 0 8pt; border-top:none;}
+  .passage:first-of-type{page-break-before:avoid;}
+  .toc-row:hover .toc-title{color:inherit;}
+  .en{font-size:10.8pt; line-height:1.5;}
+  .ko{font-size:8.6pt; line-height:1.45;}
+  .sent{padding:7pt 0;}
+  .vocab{background:#FAF8F2 !important; -webkit-print-color-adjust:exact; print-color-adjust:exact;}
+  .badge{-webkit-print-color-adjust:exact; print-color-adjust:exact;}
+  .kw{-webkit-print-color-adjust:exact; print-color-adjust:exact;}
+  footer{page-break-before:avoid;}
+  a{color:inherit; text-decoration:none;}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="cover">
+    <div class="tag">2027학년도 · EBS 수능특강 사용설명서 영어</div>
+    <h1>지문 분석 노트<br><em>40 Passages</em>, 직독직해</h1>
+    <p class="sub">영어 본문은 한 문장씩, 우측에는 간결한 우리말 해석을 나란히 두었습니다. 핵심 어휘는 각 지문 하단에 정리했습니다.</p>
+    <div class="meta">
+      <span><b>본교재</b> 17 – 30강</span>
+      <span><b>실전</b> Test 1 · 2 · 3</span>
+      <span><b>총</b> 40개 지문</span>
+    </div>
+  </div>
+
+  <nav class="toc">
+    <h3>Contents</h3>
+    <div class="toc-cap">강 · 번호 / 제목</div>
+    <a class="toc-row" href="#p1"><span class="toc-num s-main">17강 6번</span><span class="toc-title">고통의 경험이 삶의 의미 인식에 미치는 영향</span><span class="toc-page">01</span></a>
+<a class="toc-row" href="#p2"><span class="toc-num s-main">18강 2번</span><span class="toc-title">위기 상황에서 위기의 유형과 세대에 따른 미디어 선택</span><span class="toc-page">02</span></a>
+<a class="toc-row" href="#p3"><span class="toc-num s-main">18강 4번</span><span class="toc-title">영화 속에서 그려지는 과거와 그것에 대한 현대적 해석</span><span class="toc-page">03</span></a>
+<a class="toc-row" href="#p4"><span class="toc-num s-main">21강 2번</span><span class="toc-title">René Descartes의 회의와 확신</span><span class="toc-page">04</span></a>
+<a class="toc-row" href="#p5"><span class="toc-num s-main">22강 1번</span><span class="toc-title">동식물종 이동을 위한 경관 연결성</span><span class="toc-page">05</span></a>
+<a class="toc-row" href="#p6"><span class="toc-num s-main">22강 3번</span><span class="toc-title">사바나의 특성을 바꾸는 인간 개입</span><span class="toc-page">06</span></a>
+<a class="toc-row" href="#p7"><span class="toc-num s-main">23강 3번</span><span class="toc-title">미생물의 광범위한 존재</span><span class="toc-page">07</span></a>
+<a class="toc-row" href="#p8"><span class="toc-num s-main">24강 1번</span><span class="toc-title">문화 관광 성격의 변화</span><span class="toc-page">08</span></a>
+<a class="toc-row" href="#p9"><span class="toc-num s-main">25강 2번</span><span class="toc-title">언어가 뇌에 미치는 영향</span><span class="toc-page">09</span></a>
+<a class="toc-row" href="#p10"><span class="toc-num s-main">26강 2번</span><span class="toc-title">문화에 따른 신호 해석 차이</span><span class="toc-page">10</span></a>
+<a class="toc-row" href="#p11"><span class="toc-num s-main">26강 3번</span><span class="toc-title">이야기가 인간의 공감 능력과 자아 인식에 미치는 영향</span><span class="toc-page">11</span></a>
+<a class="toc-row" href="#p12"><span class="toc-num s-main">27강 2번</span><span class="toc-title">자동차로 인한 교외 지역의 확장</span><span class="toc-page">12</span></a>
+<a class="toc-row" href="#p13"><span class="toc-num s-main">28강 3번</span><span class="toc-title">성공과 실패의 중요도 평가</span><span class="toc-page">13</span></a>
+<a class="toc-row" href="#p14"><span class="toc-num s-main">29강 2번</span><span class="toc-title">인터넷이 바꾼 패션 시장과 소비자 행동</span><span class="toc-page">14</span></a>
+<a class="toc-row" href="#p15"><span class="toc-num s-main">30강 1번</span><span class="toc-title">영양소의 적정량 섭취</span><span class="toc-page">15</span></a>
+<a class="toc-row" href="#p16"><span class="toc-num s-main">30강 2번</span><span class="toc-title">특정 상황에 자동 반응하는 식이 행동</span><span class="toc-page">16</span></a>
+<a class="toc-row" href="#p17"><span class="toc-num s-t1">Test 1 6번</span><span class="toc-title">새로운 식품 기술 도입의 방해 요소</span><span class="toc-page">17</span></a>
+<a class="toc-row" href="#p18"><span class="toc-num s-t1">Test 1 14번</span><span class="toc-title">개념적 범주에 대한 부정적 태도</span><span class="toc-page">18</span></a>
+<a class="toc-row" href="#p19"><span class="toc-num s-t1">Test 1 15번</span><span class="toc-title">감정의 보편성</span><span class="toc-page">19</span></a>
+<a class="toc-row" href="#p20"><span class="toc-num s-t1">Test 1 16번</span><span class="toc-title">논리와 관찰을 결합한 갈릴레오</span><span class="toc-page">20</span></a>
+<a class="toc-row" href="#p21"><span class="toc-num s-t1">Test 1 17번</span><span class="toc-title">소비 유도를 위한 부가적 가치</span><span class="toc-page">21</span></a>
+<a class="toc-row" href="#p22"><span class="toc-num s-t1">Test 1 19번</span><span class="toc-title">이야기와 플롯</span><span class="toc-page">22</span></a>
+<a class="toc-row" href="#p23"><span class="toc-num s-t1">Test 1 23번</span><span class="toc-title">동물의 과시 행동</span><span class="toc-page">23</span></a>
+<a class="toc-row" href="#p24"><span class="toc-num s-t2">Test 2 5번</span><span class="toc-title">패션의 물질성과 그 문화적 의미</span><span class="toc-page">24</span></a>
+<a class="toc-row" href="#p25"><span class="toc-num s-t2">Test 2 6번</span><span class="toc-title">소셜 미디어가 Z세대의 사회성 발달에 미치는 영향</span><span class="toc-page">25</span></a>
+<a class="toc-row" href="#p26"><span class="toc-num s-t2">Test 2 7번</span><span class="toc-title">과학의 필수 요소인 이성과 실험</span><span class="toc-page">26</span></a>
+<a class="toc-row" href="#p27"><span class="toc-num s-t2">Test 2 13번</span><span class="toc-title">인터넷으로 인한 진실의 상대화</span><span class="toc-page">27</span></a>
+<a class="toc-row" href="#p28"><span class="toc-num s-t2">Test 2 14번</span><span class="toc-title">Hawthorne 효과</span><span class="toc-page">28</span></a>
+<a class="toc-row" href="#p29"><span class="toc-num s-t2">Test 2 17번</span><span class="toc-title">선택적 진화 원리와 그것의 경제적 유사성</span><span class="toc-page">29</span></a>
+<a class="toc-row" href="#p30"><span class="toc-num s-t2">Test 2 18번</span><span class="toc-title">패션 소매업체의 반품 관리 혁신</span><span class="toc-page">30</span></a>
+<a class="toc-row" href="#p31"><span class="toc-num s-t2">Test 2 21번</span><span class="toc-title">부와 건강 문제에서 인과 관계의 오류</span><span class="toc-page">31</span></a>
+<a class="toc-row" href="#p32"><span class="toc-num s-t2">Test 2 22번</span><span class="toc-title">기술 발전에 따른 의사소통 장르의 융합</span><span class="toc-page">32</span></a>
+<a class="toc-row" href="#p33"><span class="toc-num s-t2">Test 2 24~25번</span><span class="toc-title">역사적 기록물로서의 식물</span><span class="toc-page">33</span></a>
+<a class="toc-row" href="#p34"><span class="toc-num s-t3">Test 3 5번</span><span class="toc-title">AI 채용 도구의 편향성</span><span class="toc-page">34</span></a>
+<a class="toc-row" href="#p35"><span class="toc-num s-t3">Test 3 7번</span><span class="toc-title">빅 데이터 해석 시 맥락의 중요성</span><span class="toc-page">35</span></a>
+<a class="toc-row" href="#p36"><span class="toc-num s-t3">Test 3 13번</span><span class="toc-title">인지적 부하가 창의성에 미치는 영향</span><span class="toc-page">36</span></a>
+<a class="toc-row" href="#p37"><span class="toc-num s-t3">Test 3 14번</span><span class="toc-title">집단성에 근거한 도덕성</span><span class="toc-page">37</span></a>
+<a class="toc-row" href="#p38"><span class="toc-num s-t3">Test 3 17번</span><span class="toc-title">기본 욕구의 보편성</span><span class="toc-page">38</span></a>
+<a class="toc-row" href="#p39"><span class="toc-num s-t3">Test 3 20번</span><span class="toc-title">개인 데이터 수집의 문제점</span><span class="toc-page">39</span></a>
+<a class="toc-row" href="#p40"><span class="toc-num s-t3">Test 3 24~25번</span><span class="toc-title">초인플레이션이 발생하고 통제되는 방식</span><span class="toc-page">40</span></a>
+  </nav>
+
+  
+<section class="passage" id="p1">
+  <header class="p-head">
+    <div class="badge s-main"><span class="b-top">17<i>강</i></span><span class="b-bot">6<i>번</i></span></div>
+    <div class="p-head-text">
+      <div class="p-eyebrow s-main">본교재</div>
+      <h2 class="p-title">고통의 경험이 삶의 의미 인식에 미치는 영향</h2>
+      <div class="kw-row"><span class="kw">meaningful lives</span><span class="kw">sufferings</span><span class="kw">experience</span><span class="kw">happy lives</span></div>
+    </div>
+    <div class="p-index">01</div>
+  </header>
+  <div class="body">
+    <div class="sent"><p class="en">The difficult times that we endure play a key role in helping us to lead more meaningful lives.</p><p class="ko">우리가 견디는 고난의 시기는 우리가 더 의미 있는 삶을 영위하도록 돕는 데 핵심적인 역할을 한다.</p></div>
+<div class="sent"><p class="en">As Jean-Paul Sartre put it, “Human life begins on the far side of despair.”</p><p class="ko">Jean-Paul Sartre가 말했듯이, “인간의 삶은 절망의 저편에서 시작한다.”</p></div>
+<div class="sent"><p class="en">That is, many of the ways people feel their lives are meaningful are grounded in the sufferings they have experienced.</p><p class="ko">즉, 사람들이 삶이 의미 있다고 느끼는 방식 중 많은 것이 자신이 겪은 고통에 기반한다.</p></div>
+<div class="sent"><p class="en">One research project investigated the differences between people who found their lives to be happy and those who found them to be meaningful.</p><p class="ko">한 연구는 자신의 삶이 행복하다고 느끼는 사람들과 의미 있다고 느끼는 사람들 사이의 차이를 조사했다.</p></div>
+<div class="sent"><p class="en">While, on average, happy lives and meaningful lives overlap a great deal, the researchers focused on those aspects of a meaningful life that were distinct from happiness.</p><p class="ko">평균적으로 행복한 삶과 의미 있는 삶은 많이 겹치지만, 연구자들은 행복과 구분되는 의미 있는 삶의 측면에 초점을 맞췄다.</p></div>
+<div class="sent"><p class="en">And, remarkably, they found that people who had more meaningful lives reported that they had more experience suffering through past negative events.</p><p class="ko">그리고 놀랍게도, 더 의미 있는 삶을 사는 사람들이 과거의 부정적인 일로 인한 고통을 더 많이 겪었다고 보고하는 것을 발견했다.</p></div>
+<div class="sent"><p class="en">They also reported worrying more and enduring more things that caused them stress.</p><p class="ko">그들은 또한 더 많이 걱정하고 스트레스를 유발하는 더 많은 일을 견딘다고 보고했다.</p></div>
+<div class="sent"><p class="en">On the other hand, these past experiences with suffering tended to reduce people’s overall levels of happiness.</p><p class="ko">반면, 이러한 과거 고통의 경험은 사람들의 전반적인 행복 수준을 감소시키는 경향이 있었다.</p></div>
+<div class="sent"><p class="en">Our sufferings, then, seem to help to provide people with the sense that their lives are more meaningful, even if these events are associated with lower feelings of happiness.</p><p class="ko">그러므로 고통은 비록 이러한 일들이 더 낮은 행복감과 관련되어 있을지라도, 사람들에게 삶이 더 의미 있다는 느낌을 제공하는 데 도움이 되는 것으로 보인다.</p></div>
+  </div>
+  
+  <div class="vocab"><div class="vocab-label">어휘</div><div class="vocab-grid"><div class="v-item"><span class="v-word">endure</span><span class="v-mean">견디다, 인내하다</span></div><div class="v-item"><span class="v-word">despair</span><span class="v-mean">절망</span></div><div class="v-item"><span class="v-word">investigate</span><span class="v-mean">조사하다</span></div><div class="v-item"><span class="v-word">overlap</span><span class="v-mean">겹치다</span></div><div class="v-item"><span class="v-word">distinct from</span><span class="v-mean">~과 구분되는</span></div><div class="v-item"><span class="v-word">remarkably</span><span class="v-mean">놀랍게도</span></div><div class="v-item"><span class="v-word">be associated with</span><span class="v-mean">~과 관련되다</span></div></div></div>
+</section>
+
+<section class="passage" id="p2">
+  <header class="p-head">
+    <div class="badge s-main"><span class="b-top">18<i>강</i></span><span class="b-bot">2<i>번</i></span></div>
+    <div class="p-head-text">
+      <div class="p-eyebrow s-main">본교재</div>
+      <h2 class="p-title">위기 상황에서 위기의 유형과 세대에 따른 미디어 선택</h2>
+      <div class="kw-row"><span class="kw">crisis</span><span class="kw">media</span><span class="kw">audiences</span><span class="kw">preference</span></div>
+    </div>
+    <div class="p-index">02</div>
+  </header>
+  <div class="body">
+    <div class="sent"><p class="en">During crises that present immediate danger (e.g., natural disasters, acts of violence or terrorism, transportation crises), people seek trusted and verified sources to ease their immediate concerns, thus turning to traditional sources such as television and radio.</p><p class="ko">즉각적인 위험을 야기하는 위기 상황(예: 자연재해, 폭력이나 테러 행위, 교통 대란)에서 사람들은 당장의 불안감을 완화하기 위해 신뢰할 수 있고 검증된 정보 출처를 찾으며, 그래서 텔레비전과 라디오 같은 전통적인 출처에 의존한다.</p></div>
+<div class="sent"><p class="en">For other crisis types, such as public health and political crises, however, people are more likely to turn to social media where they can seek multiple voices and a variety of expert opinions, as, unlike the first set of crises, public health and political crises may be more subjective and less straightforward, and thus necessitate a deeper dive into supplementary information and evidence.</p><p class="ko">그러나 공중 보건 및 정치적 위기 같은 다른 유형의 위기에서는 사람들이 여러 목소리와 다양한 전문가 의견을 찾을 수 있는 소셜 미디어에 더 의존하는 경향이 있는데, 첫 번째 유형과 달리 공중 보건 및 정치적 위기는 더 주관적이고 덜 단순명료하여 보충 정보와 증거에 대한 심층 조사가 필요할 수 있기 때문이다.</p></div>
+<div class="sent"><p class="en">In addition to the type of crisis at hand, Liu, a communication scholar, and colleagues argued that traditional and social media have different effects on different audiences regarding the motivation to follow instructions and recommended behaviors during crises.</p><p class="ko">당면한 위기 유형 외에도, 의사소통 분야 학자인 Liu와 동료들은 전통적인 매체와 소셜 미디어가 위기 상황에서 지침과 권장 행동을 따르려는 동기와 관련하여 서로 다른 시청자에게 서로 다른 영향을 미친다고 주장했다.</p></div>
+<div class="sent"><p class="en">For example, although younger audiences seem to favor social media to traditional media sources during times of crisis, older audiences indicate a preference for traditional media.</p><p class="ko">예를 들어, 더 젊은 시청자는 위기 상황에서 전통적인 매체보다 소셜 미디어를 선호하는 것으로 보이는 반면, 나이가 든 시청자는 전통적인 매체를 더 선호하는 것으로 보인다.</p></div>
+<div class="sent"><p class="en">Thus, both traditional and social media play a prominent role in delivering important scientific information to the public during crises.</p><p class="ko">따라서 전통적인 매체와 소셜 미디어 둘 다 위기 상황에서 대중에게 중요한 과학적 정보를 전달하는 데 중요한 역할을 한다.</p></div>
+  </div>
+  
+  <div class="vocab"><div class="vocab-label">어휘</div><div class="vocab-grid"><div class="v-item"><span class="v-word">present</span><span class="v-mean">야기하다, 겪게 하다</span></div><div class="v-item"><span class="v-word">verified</span><span class="v-mean">검증된</span></div><div class="v-item"><span class="v-word">multiple</span><span class="v-mean">다양한</span></div><div class="v-item"><span class="v-word">straightforward</span><span class="v-mean">단순명료한</span></div><div class="v-item"><span class="v-word">supplementary</span><span class="v-mean">보충적인</span></div><div class="v-item"><span class="v-word">favor</span><span class="v-mean">선호하다</span></div><div class="v-item"><span class="v-word">preference</span><span class="v-mean">선호</span></div><div class="v-item"><span class="v-word">immediate</span><span class="v-mean">즉각적인</span></div><div class="v-item"><span class="v-word">subjective</span><span class="v-mean">주관적인</span></div><div class="v-item"><span class="v-word">necessitate</span><span class="v-mean">필요로 하다</span></div><div class="v-item"><span class="v-word">indicate</span><span class="v-mean">나타내다</span></div><div class="v-item"><span class="v-word">prominent</span><span class="v-mean">중요한</span></div></div></div>
+</section>
+
+<section class="passage" id="p3">
+  <header class="p-head">
+    <div class="badge s-main"><span class="b-top">18<i>강</i></span><span class="b-bot">4<i>번</i></span></div>
+    <div class="p-head-text">
+      <div class="p-eyebrow s-main">본교재</div>
+      <h2 class="p-title">영화 속에서 그려지는 과거와 그것에 대한 현대적 해석</h2>
+      <div class="kw-row"><span class="kw">present</span><span class="kw">past</span><span class="kw">culturally dated films</span><span class="kw">attitude</span><span class="kw">anachronism</span></div>
+    </div>
+    <div class="p-index">03</div>
+  </header>
+  <div class="body">
+    <div class="sent"><p class="en">As the set of cultural norms and categories taken for granted at any particular time, the present is normally more or less invisible to those who participate in it.</p><p class="ko">어느 특정 시점에 당연시되는 문화적 규범과 범주의 집합으로서, 현재는 그것에 참여하는 사람들에게 보통 거의 보이지 않는다.</p></div>
+<div class="sent"><p class="en">It is the unthought background of their thought and action, like water to a fish, or air to a dove.</p><p class="ko">그것은 물고기에게 물처럼, 혹은 비둘기에게 공기처럼 그들의 생각과 행동의 무의식적인 배경이다.</p></div>
+<div class="sent"><p class="en">In films, this background can sometimes become visible as a bygone present in a film that is not just historically but culturally dated.</p><p class="ko">영화에서 이 배경은 역사적으로뿐만 아니라 문화적으로도 시대가 지난 영화에서 지나간 현재로 가시화될 수 있다.</p></div>
+<div class="sent"><p class="en">In the culturally dated film, attitudes and ways of behaving that have altered over time and which now appear as quaint, strange, ‘incorrect’ or problematic are taken for granted by the characters in the film, and go unquestioned or are even happily endorsed in the film’s narrative.</p><p class="ko">문화적으로 시대가 지난 영화에서, 시간이 지나면서 변했고 이제는 기이하거나 이상하거나 ‘부적절’하거나 문제가 되는 것으로 보이는 태도와 행동 방식이 영화 속 인물들에 의해 당연시되며, 영화의 서사에서 의심 없이 받아들여지거나 심지어 기꺼이 지지받는다.</p></div>
+<div class="sent"><p class="en">The present is also visible in contemporary historical dramas that ‘read the past in terms of the present’, anachronistically importing modern attitudes into the past they portray.</p><p class="ko">현재는 또한 ‘현재의 관점으로 과거를 해석하는’, 시대착오적으로 현대의 태도를 그들이 묘사하는 과거 속으로 끌어오는 현대의 역사 드라마에서도 가시화된다.</p></div>
+<div class="sent"><p class="en">This is something that is doubly evident in dated historical films that read the past in terms of their present, where the anachronisms are themselves reflective of a bygone present.</p><p class="ko">이는 과거를 ‘자체의’ 현재라는 견지에서 해석하는 시대가 지난 역사 영화에서 한층 더 명확히 드러나는데, 이러한 영화에서는 시대착오적인 요소 자체가 지나간 현재를 반영하고 있다.</p></div>
+  </div>
+  <p class="footnote">quaint 기이한 · endorse (공개적으로) 지지하다 · anachronistically 시대착오적으로</p>
+  <div class="vocab"><div class="vocab-label">어휘</div><div class="vocab-grid"><div class="v-item"><span class="v-word">take ~ for granted</span><span class="v-mean">~을 당연시하다</span></div><div class="v-item"><span class="v-word">unthought</span><span class="v-mean">무의식적인</span></div><div class="v-item"><span class="v-word">alter</span><span class="v-mean">변하다, 바꾸다</span></div><div class="v-item"><span class="v-word">narrative</span><span class="v-mean">서사</span></div><div class="v-item"><span class="v-word">portray</span><span class="v-mean">묘사하다</span></div><div class="v-item"><span class="v-word">invisible</span><span class="v-mean">보이지 않는</span></div><div class="v-item"><span class="v-word">bygone</span><span class="v-mean">지나간, 과거의</span></div><div class="v-item"><span class="v-word">unquestioned</span><span class="v-mean">의심 없이 받아들여지는</span></div><div class="v-item"><span class="v-word">import</span><span class="v-mean">끌어오다</span></div><div class="v-item"><span class="v-word">reflective</span><span class="v-mean">반영하는</span></div></div></div>
+</section>
+
+<section class="passage" id="p4">
+  <header class="p-head">
+    <div class="badge s-main"><span class="b-top">21<i>강</i></span><span class="b-bot">2<i>번</i></span></div>
+    <div class="p-head-text">
+      <div class="p-eyebrow s-main">본교재</div>
+      <h2 class="p-title">René Descartes의 회의와 확신</h2>
+      <div class="kw-row"><span class="kw">senses</span><span class="kw">deceive</span><span class="kw">think</span><span class="kw">reason</span></div>
+    </div>
+    <div class="p-index">04</div>
+  </header>
+  <div class="body">
+    <div class="sent"><p class="en">The idea that our senses may be deceiving us was taken up by the French philosopher and mathematician René Descartes.</p><p class="ko">우리의 감각이 우리를 속이고 있을 수도 있다는 생각은 프랑스의 철학자이자 수학자인 René Descartes에 의해 다루어졌다.</p></div>
+<div class="sent"><p class="en">He realized that sometimes our senses give us a false impression — a straight stick in a glass of water appears to be bent, for example.</p><p class="ko">그는 때때로 우리의 감각이 우리에게 거짓 인상을 준다는 것을 깨달았는데, 예를 들어 물잔 속의 곧은 막대기가 구부러져 보이는 것이다.</p></div>
+<div class="sent"><p class="en">And if we know that they can be unreliable, it would be wrong to trust them completely — everything that we experience with our senses might be false.</p><p class="ko">그리고 그것을 신뢰할 수 없을 수도 있다는 것을 안다면, 그것을 전적으로 믿는 것은 잘못된 일일 텐데, 우리가 감각을 통해 경험하는 모든 것이 거짓일 수 있기 때문이다.</p></div>
+<div class="sent"><p class="en">It might even be that we are asleep, and that the world we are experiencing is no more than a dream, or that God or some mischievous power is making us believe things that are not really true.</p><p class="ko">심지어 우리가 잠들어 있어서 우리가 경험하고 있는 세계가 단지 꿈에 불과하거나, 신이나 어떤 장난기 많은 존재가 우리로 하여금 실제로는 참이 아닌 것들을 믿게 만들고 있을 수도 있다.</p></div>
+<div class="sent"><p class="en">If that is the case, though, we can never know anything for sure.</p><p class="ko">하지만 만약 그렇다면, 우리는 어떤 것도 결코 확실히 알 수 없다.</p></div>
+<div class="sent"><p class="en">But Descartes then showed that there was one thing he could be sure of: in order to be deceived, he must exist, and exist as a thing that thinks.</p><p class="ko">그러나 Descartes는 그다음 자신이 확신할 수 있는 한 가지가 있음을 보여주었는데, 속기 위해서는 그가 존재해야 하며, 그것도 생각하는 존재로서 존재해야 한다는 것이다.</p></div>
+<div class="sent"><p class="en">So, although his senses could not be trusted, he could be sure he existed as something that was capable of thinking and reasoning.</p><p class="ko">그래서 그의 감각은 신뢰될 수 없을지라도, 그는 자신이 생각하고 추론할 수 있는 무언가로서 존재한다는 것은 확신할 수 있었다.</p></div>
+  </div>
+  <p class="footnote">mischievous 장난기 많은</p>
+  <div class="vocab"><div class="vocab-label">어휘</div><div class="vocab-grid"><div class="v-item"><span class="v-word">deceive</span><span class="v-mean">속이다</span></div><div class="v-item"><span class="v-word">philosopher</span><span class="v-mean">철학자</span></div><div class="v-item"><span class="v-word">impression</span><span class="v-mean">인상</span></div><div class="v-item"><span class="v-word">unreliable</span><span class="v-mean">신뢰할 수 없는</span></div><div class="v-item"><span class="v-word">power</span><span class="v-mean">(신적인) 존재</span></div><div class="v-item"><span class="v-word">reason</span><span class="v-mean">추론하다</span></div><div class="v-item"><span class="v-word">take up</span><span class="v-mean">~을 다루다</span></div><div class="v-item"><span class="v-word">false</span><span class="v-mean">거짓의, 틀린</span></div><div class="v-item"><span class="v-word">bent</span><span class="v-mean">구부러진</span></div><div class="v-item"><span class="v-word">no more than</span><span class="v-mean">단지 ~에 불과한</span></div><div class="v-item"><span class="v-word">exist</span><span class="v-mean">존재하다</span></div></div></div>
+</section>
+
+<section class="passage" id="p5">
+  <header class="p-head">
+    <div class="badge s-main"><span class="b-top">22<i>강</i></span><span class="b-bot">1<i>번</i></span></div>
+    <div class="p-head-text">
+      <div class="p-eyebrow s-main">본교재</div>
+      <h2 class="p-title">동식물종 이동을 위한 경관 연결성</h2>
+      <div class="kw-row"><span class="kw">connectivity</span><span class="kw">landscape</span><span class="kw">conservation</span><span class="kw">barriers</span></div>
+    </div>
+    <div class="p-index">05</div>
+  </header>
+  <div class="body">
+    <div class="sent"><p class="en">Connectivity, the capacity of a landscape to support movement by any given species across the landscape, is of increasing concern for conservation biologists.</p><p class="ko">연결성, 즉 어떤 특정 종이든 경관을 가로질러 이동할 수 있도록 도와주는 경관의 능력은 보전 생물학자에게 점점 더 큰 관심사가 되고 있다.</p></div>
+<div class="sent"><p class="en">As the connectivity of a landscape increases from the human perspective (generally through increases in road networks), connectivity decreases for many other species.</p><p class="ko">인간의 관점에서 경관의 연결성이 (일반적으로 도로망의 증가를 통해) 증가함에 따라, 다른 많은 종에서는 연결성이 감소한다.</p></div>
+<div class="sent"><p class="en">Although we may see many species of animals moving across human landscapes (e.g., deer, wolves, and turtles crossing roads or wandering through our backyards), landscapes substantially altered for human use act as barriers to movement of both animal and plant species.</p><p class="ko">비록 우리가 많은 동물종이 인간 경관을 가로질러 이동하는 것을 보기도 하지만(예: 사슴, 늑대, 거북이 도로를 건너거나 우리 뒷마당을 돌아다니거나), 인간의 사용을 위해 크게 바뀐 경관은 동물종과 식물종 둘 다의 이동에 장벽으로 작용한다.</p></div>
+<div class="sent"><p class="en">In some cases, these barriers are incomplete — many turtles die on roads, but some make it across.</p><p class="ko">어떤 경우에는 이러한 장벽이 완전하지 않아서, 많은 거북이가 도로에서 죽지만 일부는 건넌다.</p></div>
+<div class="sent"><p class="en">In other cases, passage is essentially impossible — cities along landscape corridors such as river valleys can effectively eliminate genetic exchange between previously connected plant and animal populations; dams can permanently halt spawning of fish by blocking travel to their breeding grounds.</p><p class="ko">또 어떤 경우에는 통행이 근본적으로 불가능한데, 하천 계곡과 같은 경관 회랑 지대를 따라 있는 도시는 이전에 서로 연결되어 있던 동식물 개체군 사이의 유전적 교류를 실질적으로 제거할 수 있고, 댐은 물고기가 번식지를 향해 이동하는 것을 막음으로써 물고기의 산란을 영구적으로 중단할 수 있다.</p></div>
+<div class="sent"><p class="en">Thus, lack of connectivity can decrease the conservation value of remaining habitat below what its mapped area might suggest, increasing the impact of fragmentation.</p><p class="ko">따라서 연결성 부족은 남아 있는 서식지의 보전 가치를 그 서식지의 지도상 면적이 보여줄 수 있는 수준 아래로 감소시켜, 파편화의 영향을 증가시킬 수 있다.</p></div>
+  </div>
+  <p class="footnote">corridor 회랑 지대 · spawning 산란 · fragmentation 파편화</p>
+  <div class="vocab"><div class="vocab-label">어휘</div><div class="vocab-grid"><div class="v-item"><span class="v-word">connectivity</span><span class="v-mean">연결성</span></div><div class="v-item"><span class="v-word">conservation</span><span class="v-mean">보전, 보존</span></div><div class="v-item"><span class="v-word">wander</span><span class="v-mean">돌아다니다</span></div><div class="v-item"><span class="v-word">barrier</span><span class="v-mean">장벽</span></div><div class="v-item"><span class="v-word">effectively</span><span class="v-mean">실질적으로</span></div><div class="v-item"><span class="v-word">permanently</span><span class="v-mean">영구적으로</span></div><div class="v-item"><span class="v-word">capacity</span><span class="v-mean">능력</span></div><div class="v-item"><span class="v-word">substantially</span><span class="v-mean">크게, 상당히</span></div><div class="v-item"><span class="v-word">incomplete</span><span class="v-mean">완전하지 않은</span></div><div class="v-item"><span class="v-word">eliminate</span><span class="v-mean">제거하다</span></div><div class="v-item"><span class="v-word">halt</span><span class="v-mean">중단하다</span></div><div class="v-item"><span class="v-word">perspective</span><span class="v-mean">관점</span></div><div class="v-item"><span class="v-word">passage</span><span class="v-mean">통행, 이동</span></div><div class="v-item"><span class="v-word">breeding</span><span class="v-mean">번식</span></div></div></div>
+</section>
+
+<section class="passage" id="p6">
+  <header class="p-head">
+    <div class="badge s-main"><span class="b-top">22<i>강</i></span><span class="b-bot">3<i>번</i></span></div>
+    <div class="p-head-text">
+      <div class="p-eyebrow s-main">본교재</div>
+      <h2 class="p-title">사바나의 특성을 바꾸는 인간 개입</h2>
+      <div class="kw-row"><span class="kw">savannas</span><span class="kw">elephants</span><span class="kw">keystone species</span><span class="kw">beneficial</span><span class="kw">disastrous</span></div>
+    </div>
+    <div class="p-index">06</div>
+  </header>
+  <div class="body">
+    <div class="sent"><p class="en">One example of human interventions modifying the character of savannas is through their effects on savanna-dwelling mammals such as elephants.</p><p class="ko">사바나의 특성을 바꾸는 인간 개입의 한 가지 예는 코끼리와 같은 사바나에 서식하는 포유류에 그것이 미치는 영향을 통해 볼 수 있다.</p></div>
+<div class="sent"><p class="en">They are what is known as a ‘keystone species’ because they have a strong effect on many aspects of the environment in which they live.</p><p class="ko">코끼리는 자신이 사는 환경의 많은 측면에 강한 영향을 미치기 때문에 ‘핵심종’으로 알려져 있다.</p></div>
+<div class="sent"><p class="en">They diversify the ecosystems which they occupy and create a mosaic of habitats by browsing, trampling, and knocking over bushes and trees.</p><p class="ko">코끼리는 자신이 점유한 생태계를 다양화하고, 관목과 나무를 뜯어 먹고, 짓밟고, 넘어뜨림으로써 서식지의 모자이크를 만들어 낸다.</p></div>
+<div class="sent"><p class="en">They also spread seeds through their eating and defecating habits and maintain or create water holes by wallowing.</p><p class="ko">코끼리는 또한 먹고 배설하는 습성을 통해 씨앗을 퍼뜨리고, 뒹굴기를 통해 물웅덩이를 유지하거나 만들어 낸다.</p></div>
+<div class="sent"><p class="en">All these roles are beneficial to other species.</p><p class="ko">이러한 모든 역할은 다른 종에 유익하다.</p></div>
+<div class="sent"><p class="en">Conversely, where human interference prevents elephants from moving freely within their habitats and leads to their numbers exceeding the carrying capacity of the savanna, their effect can be environmentally disastrous.</p><p class="ko">반대로, 인간의 간섭으로 인해 코끼리가 서식지 내에서 자유롭게 이동하지 못하고 개체 수가 사바나의 수용력을 초과하게 되는 곳에서는 그 영향이 환경적으로 재앙일 수 있다.</p></div>
+<div class="sent"><p class="en">Equally, if humans reduce elephant numbers in a particular piece of savanna, the savanna may become less diverse and less open, and its water holes may fill with mud.</p><p class="ko">마찬가지로, 인간이 사바나의 특정 지역에서 코끼리 수를 줄이면, 그 사바나는 덜 다양하고 덜 개방적이게 될 수도 있고, 그곳의 물웅덩이는 진흙으로 채워질 수도 있다.</p></div>
+<div class="sent"><p class="en">This will be harmful to other species.</p><p class="ko">이는 다른 종에 해로울 것이다.</p></div>
+  </div>
+  <p class="footnote">trample 짓밟다 · defecate 배설하다 · wallow 뒹굴다</p>
+  <div class="vocab"><div class="vocab-label">어휘</div><div class="vocab-grid"><div class="v-item"><span class="v-word">intervention</span><span class="v-mean">개입</span></div><div class="v-item"><span class="v-word">character</span><span class="v-mean">특성, 특징</span></div><div class="v-item"><span class="v-word">keystone species</span><span class="v-mean">핵심종</span></div><div class="v-item"><span class="v-word">diversify</span><span class="v-mean">다양화하다</span></div><div class="v-item"><span class="v-word">occupy</span><span class="v-mean">점유하다</span></div><div class="v-item"><span class="v-word">browse</span><span class="v-mean">뜯어 먹다</span></div><div class="v-item"><span class="v-word">interference</span><span class="v-mean">간섭</span></div><div class="v-item"><span class="v-word">carrying capacity</span><span class="v-mean">수용력</span></div><div class="v-item"><span class="v-word">modify</span><span class="v-mean">바꾸다, 수정하다</span></div><div class="v-item"><span class="v-word">dwell</span><span class="v-mean">서식하다</span></div><div class="v-item"><span class="v-word">aspect</span><span class="v-mean">측면, 양상</span></div><div class="v-item"><span class="v-word">ecosystem</span><span class="v-mean">생태계</span></div><div class="v-item"><span class="v-word">habitat</span><span class="v-mean">서식지</span></div><div class="v-item"><span class="v-word">beneficial</span><span class="v-mean">유익한, 이로운</span></div><div class="v-item"><span class="v-word">exceed</span><span class="v-mean">초과하다</span></div><div class="v-item"><span class="v-word">disastrous</span><span class="v-mean">재앙인</span></div></div></div>
+</section>
+
+<section class="passage" id="p7">
+  <header class="p-head">
+    <div class="badge s-main"><span class="b-top">23<i>강</i></span><span class="b-bot">3<i>번</i></span></div>
+    <div class="p-head-text">
+      <div class="p-eyebrow s-main">본교재</div>
+      <h2 class="p-title">미생물의 광범위한 존재</h2>
+      <div class="kw-row"><span class="kw">living things</span><span class="kw">extreme environments</span><span class="kw">microorganisms</span><span class="kw">biased perspective</span></div>
+    </div>
+    <div class="p-index">07</div>
+  </header>
+  <div class="body">
+    <div class="sent"><p class="en">Living things are not confined to the familiar temperate realm of land, water, and sunlight inhabited by plants and plant-eating animals.</p><p class="ko">생명체는 식물과 초식 동물이 서식하는 땅과 물, 햇빛이 있는 익숙한 온대 영역에만 국한되지 않는다.</p></div>
+<div class="sent"><p class="en">They can be found in the darkest depths of the ocean, in hot volcanic mud, in pools beneath the frozen surface of the Antarctic, and buried kilometers deep in the Earth’s crust.</p><p class="ko">그것은 해양의 가장 어두운 심연에서, 뜨거운 화산 진흙에서, 남극의 얼어붙은 표면 아래의 웅덩이에서, 그리고 지각 속 수 킬로미터 깊이에 묻힌 채로 발견될 수 있다.</p></div>
+<div class="sent"><p class="en">The creatures that live in these extreme environments are generally unfamiliar, not only because they are inaccessible, but also because they are mostly microscopic.</p><p class="ko">이러한 극단적인 환경에 사는 생물은 일반적으로 생소한데, 이는 그것이 접근하기 어려울 뿐만 아니라 대부분 극히 작기 때문이다.</p></div>
+<div class="sent"><p class="en">In more homely habitats, too, most organisms are too small for us to see without special equipment: they tend to go unnoticed, unless they cause a disease or rot the timbers of our houses.</p><p class="ko">더 흔한 환경에서도 대부분의 생물은 특수 장비 없이는 볼 수 없을 만큼 너무 작아서, 질병을 일으키거나 집의 목재를 썩히지 않는 한 눈에 띄지 않는 경향이 있다.</p></div>
+<div class="sent"><p class="en">Yet microorganisms make up most of the total mass of living matter on our planet.</p><p class="ko">하지만 미생물은 지구상에 있는 생물 총량의 대부분을 차지한다.</p></div>
+<div class="sent"><p class="en">Only recently, through new methods of molecular analysis and specifically through the analysis of DNA sequences, have we begun to get a picture of life on Earth that is not grossly distorted by our biased perspective as large animals living on dry land.</p><p class="ko">단지 최근에야, 새로운 분자 분석 기법을 통해, 특히 DNA 서열 분석을 통해, 우리는 육지에 사는 큰 동물로서의 우리의 편향된 시각에 의해 심하게 왜곡되지 않은 지구 생명의 전반적인 모습을 파악하기 시작했다.</p></div>
+  </div>
+  <p class="footnote">temperate 온대의 · Earth’s crust 지각 · microscopic 극히 작은</p>
+  <div class="vocab"><div class="vocab-label">어휘</div><div class="vocab-grid"><div class="v-item"><span class="v-word">confine</span><span class="v-mean">국한시키다</span></div><div class="v-item"><span class="v-word">inhabit</span><span class="v-mean">서식하다</span></div><div class="v-item"><span class="v-word">extreme</span><span class="v-mean">극단적인</span></div><div class="v-item"><span class="v-word">organism</span><span class="v-mean">생물, 유기체</span></div><div class="v-item"><span class="v-word">timber</span><span class="v-mean">목재</span></div><div class="v-item"><span class="v-word">molecular</span><span class="v-mean">분자의</span></div><div class="v-item"><span class="v-word">grossly</span><span class="v-mean">심하게</span></div><div class="v-item"><span class="v-word">biased</span><span class="v-mean">편향된</span></div><div class="v-item"><span class="v-word">realm</span><span class="v-mean">영역</span></div><div class="v-item"><span class="v-word">pool</span><span class="v-mean">웅덩이</span></div><div class="v-item"><span class="v-word">homely</span><span class="v-mean">흔한</span></div><div class="v-item"><span class="v-word">rot</span><span class="v-mean">썩히다</span></div><div class="v-item"><span class="v-word">microorganism</span><span class="v-mean">미생물</span></div><div class="v-item"><span class="v-word">distort</span><span class="v-mean">왜곡하다</span></div></div></div>
+</section>
+
+<section class="passage" id="p8">
+  <header class="p-head">
+    <div class="badge s-main"><span class="b-top">24<i>강</i></span><span class="b-bot">1<i>번</i></span></div>
+    <div class="p-head-text">
+      <div class="p-eyebrow s-main">본교재</div>
+      <h2 class="p-title">문화 관광 성격의 변화</h2>
+      <div class="kw-row"><span class="kw">cultural tourist</span><span class="kw">museum</span><span class="kw">everyday life</span><span class="kw">experiential aspects</span><span class="kw">ethnic tourism</span></div>
+    </div>
+    <div class="p-index">08</div>
+  </header>
+  <div class="body">
+    <div class="sent"><p class="en">Today’s cultural tourist is just as likely to be in search of ‘popular’, ‘everyday’ or ‘street’ culture as they are likely to visit a heritage site or a museum.</p><p class="ko">오늘날의 문화 관광객은 유적지나 박물관을 방문하려는 것만큼이나 ‘대중적인’, ‘일상적인’, 혹은 ‘길거리’ 문화를 찾을 것 같다.</p></div>
+<div class="sent"><p class="en">The museum seems to have lost its dominant role as a factory of meaning in (post)modern society, so cultural tourists have gone in search of meaning elsewhere.</p><p class="ko">박물관은 (포스트)모던 사회에서 의미를 만들어 내는 공장으로서의 지배적인 역할을 상실한 것처럼 보여서, 문화 관광객은 의미를 찾아 다른 곳으로 갔다.</p></div>
+<div class="sent"><p class="en">The predominant direction of expansion has been into ‘everyday life’.</p><p class="ko">확장의 주된 방향은 ‘일상생활’로의 확장이었다.</p></div>
+<div class="sent"><p class="en">Cultural tourism is as much based on experiencing as it is on seeing; therefore, Raymond Williams’ definitions of culture as a whole way of life as well as the arts and learning are particularly relevant here.</p><p class="ko">문화 관광은 보는 것만큼이나 경험하는 것에 기반하고 있어서, 예술 및 학문뿐 아니라 삶의 전체 방식으로서의 문화라는 Raymond Williams의 정의가 여기에서 특히 적절하다.</p></div>
+<div class="sent"><p class="en">Past definitions of cultural tourism have placed too much emphasis on cultural tourism as a form of arts or heritage tourism in its narrowest sense; for example, visiting museums, monuments, galleries and theatres.</p><p class="ko">문화 관광에 대한 과거의 정의는 가장 좁은 의미의 예술 또는 유산 관광의 한 형태로서의 문화 관광에 너무 많은 강조를 두었는데, 예컨대 박물관, 기념물, 미술관, 극장을 방문하는 등이다.</p></div>
+<div class="sent"><p class="en">Cultural tourists are also interested in the more experiential aspects of culture.</p><p class="ko">문화 관광객은 문화의 보다 경험적인 측면에도 관심을 가진다.</p></div>
+<div class="sent"><p class="en">In an international context, particularly in the context of indigenous or ethnic tourism, the way of life of a people can be a central focus, where the traveller is motivated primarily by first-hand, authentic or intimate contact with people whose ethnic or cultural background is different from their own.</p><p class="ko">국제적 상황에서, 특히 토착 관광이나 민족 관광 상황에서는 한 민족의 생활 방식이 중심 초점이 될 수 있는데, 여기서 여행자는 주로 자신과 민족적·문화적 배경이 다른 사람들과의 직접적이거나 진정한 또는 친밀한 접촉에서 동기를 얻는다.</p></div>
+  </div>
+  <p class="footnote">indigenous 토착의, 지역 고유의</p>
+  <div class="vocab"><div class="vocab-label">어휘</div><div class="vocab-grid"><div class="v-item"><span class="v-word">heritage site</span><span class="v-mean">유적지</span></div><div class="v-item"><span class="v-word">expansion</span><span class="v-mean">확장</span></div><div class="v-item"><span class="v-word">relevant</span><span class="v-mean">적절한, 관련 있는</span></div><div class="v-item"><span class="v-word">monument</span><span class="v-mean">기념물</span></div><div class="v-item"><span class="v-word">ethnic</span><span class="v-mean">민족의</span></div><div class="v-item"><span class="v-word">authentic</span><span class="v-mean">진정한, 실제의</span></div><div class="v-item"><span class="v-word">dominant</span><span class="v-mean">지배적인</span></div><div class="v-item"><span class="v-word">definition</span><span class="v-mean">정의</span></div><div class="v-item"><span class="v-word">emphasis</span><span class="v-mean">강조</span></div><div class="v-item"><span class="v-word">aspect</span><span class="v-mean">측면</span></div><div class="v-item"><span class="v-word">primarily</span><span class="v-mean">주로</span></div><div class="v-item"><span class="v-word">intimate</span><span class="v-mean">친밀한</span></div></div></div>
+</section>
+
+<section class="passage" id="p9">
+  <header class="p-head">
+    <div class="badge s-main"><span class="b-top">25<i>강</i></span><span class="b-bot">2<i>번</i></span></div>
+    <div class="p-head-text">
+      <div class="p-eyebrow s-main">본교재</div>
+      <h2 class="p-title">언어가 뇌에 미치는 영향</h2>
+      <div class="kw-row"><span class="kw">positive</span><span class="kw">brains</span><span class="kw">word</span><span class="kw">negative</span><span class="kw">powerful</span></div>
+    </div>
+    <div class="p-index">09</div>
+  </header>
+  <div class="body">
+    <div class="sent"><p class="en">When we lecture, scold, yell, or criticize, when we say something positive but in a sarcastic tone, or when we try to make our kids feel guilty, it activates their amygdala, triggering their stress response and putting them into a defensive, rigid, reactive state.</p><p class="ko">우리가 훈계하거나 꾸짖거나 소리를 지르거나 비판할 때, 긍정적인 말을 하면서도 비꼬는 어조로 말할 때, 또는 자녀에게 죄책감을 느끼게 하려고 할 때, 그것은 아이들의 편도체를 활성화시켜, 그들의 스트레스 반응을 촉발하고 그들을 방어적이고 경직된 반응 상태에 빠지게 한다.</p></div>
+<div class="sent"><p class="en">Even more basic, when we say no or don’t, it releases stress chemicals in our kids’ brains (and in ours) that are associated with fear and anger.</p><p class="ko">한층 더 기본적으로, 우리가 ‘안 돼’라고 하거나 ‘하지 마’라고 하면, 그것은 자녀의 뇌(그리고 우리의 뇌)에서 공포 및 분노와 관련된 스트레스 화학 물질을 방출한다.</p></div>
+<div class="sent"><p class="en">Functional brain imaging research has shown that even seeing the word no on a screen for less than a second while you’re lying in an MRI scanner will cause your brain to suddenly release dozens of stress-producing hormones and neurotransmitters.</p><p class="ko">기능적 뇌 영상 연구에 따르면, MRI 스캐너에 누워 있는 동안 1초도 안 되는 시간 동안 화면에서 ‘안 돼’라는 단어를 보는 것만으로도 뇌에서 갑자기 수십 가지 스트레스 유발 호르몬과 신경전달물질을 방출하게 할 것이다.</p></div>
+<div class="sent"><p class="en">Conversely, positive words like yes, love, and peace activate systems in the prefrontal cortex that are related to emotional regulation.</p><p class="ko">반대로, ‘그래’, ‘사랑’, ‘평화’ 같은 긍정적인 단어는 감정 조절과 관련된 전전두엽 피질의 시스템을 활성화한다.</p></div>
+<div class="sent"><p class="en">The problem is that negative words like no and don’t have a more powerful effect on kids than positive words.</p><p class="ko">문제는 ‘안 돼’, ‘하지 마’ 같은 부정적인 단어가 긍정적인 단어보다 아이들에게 더 강력한 영향을 미친다는 것이다.</p></div>
+<div class="sent"><p class="en">For this reason, the researchers Suniya Luthar and John Gottman say that “bad is stronger than good” when it comes to communicating with children and teens.</p><p class="ko">이러한 이유로 연구자 Suniya Luthar와 John Gottman은 어린이 및 10대와의 의사소통에 관해서 ‘나쁜 것이 좋은 것보다 더 강하다’고 말한다.</p></div>
+  </div>
+  <p class="footnote">sarcastic 비꼬는 · amygdala 편도체 · prefrontal cortex 전전두엽 피질</p>
+  <div class="vocab"><div class="vocab-label">어휘</div><div class="vocab-grid"><div class="v-item"><span class="v-word">criticize</span><span class="v-mean">비판하다</span></div><div class="v-item"><span class="v-word">activate</span><span class="v-mean">활성화하다</span></div><div class="v-item"><span class="v-word">defensive</span><span class="v-mean">방어적인</span></div><div class="v-item"><span class="v-word">release</span><span class="v-mean">방출하다</span></div><div class="v-item"><span class="v-word">neurotransmitter</span><span class="v-mean">신경전달물질</span></div><div class="v-item"><span class="v-word">regulation</span><span class="v-mean">조절</span></div><div class="v-item"><span class="v-word">guilty</span><span class="v-mean">죄책감이 드는</span></div><div class="v-item"><span class="v-word">trigger</span><span class="v-mean">촉발하다</span></div><div class="v-item"><span class="v-word">rigid</span><span class="v-mean">경직된</span></div><div class="v-item"><span class="v-word">functional</span><span class="v-mean">기능적인</span></div><div class="v-item"><span class="v-word">conversely</span><span class="v-mean">반대로</span></div></div></div>
+</section>
+
+<section class="passage" id="p10">
+  <header class="p-head">
+    <div class="badge s-main"><span class="b-top">26<i>강</i></span><span class="b-bot">2<i>번</i></span></div>
+    <div class="p-head-text">
+      <div class="p-eyebrow s-main">본교재</div>
+      <h2 class="p-title">문화에 따른 신호 해석 차이</h2>
+      <div class="kw-row"><span class="kw">signals</span><span class="kw">communicative</span><span class="kw">informative</span><span class="kw">intention</span></div>
+    </div>
+    <div class="p-index">10</div>
+  </header>
+  <div class="body">
+    <div class="sent"><p class="en">Linguists typically distinguish between signals that are communicative and those that are informative, depending on whether the information is conveyed intentionally or not.</p><p class="ko">언어학자들은 정보가 의도적으로 전달되는지 아닌지에 따라 의사소통용 신호와 정보성 신호를 일반적으로 구분한다.</p></div>
+<div class="sent"><p class="en">For example, a deliberate wink is distinguished from an involuntary blink by the communicative intention that lies behind it.</p><p class="ko">예를 들어, 의도적인 윙크는 그 뒤에 숨겨진 의사소통 의도에 따라 무의식적인 눈 깜빡임과 구별된다.</p></div>
+<div class="sent"><p class="en">Yet in intercultural interaction, information conveyed unintentionally may actually be interpreted as intentional; for instance, in some cultures, showing the soles of one’s shoes can communicate an insult, and when somebody does that, it is typically assumed to have communicative intent.</p><p class="ko">하지만 문화 간 상호 작용에서는 의도하지 않게 전달된 정보가 실제로는 의도적인 것으로 해석될 수 있는데, 예를 들어 일부 문화권에서는 신발 밑창을 보여주는 것이 모욕감을 전달할 수 있으며, 누군가 그렇게 할 때 그것은 일반적으로 의사소통 의도가 있는 것으로 간주된다.</p></div>
+<div class="sent"><p class="en">However, for someone from a cultural group where that convention does not exist, such behaviour would be unintentional and hence would not be communicative.</p><p class="ko">그러나 그러한 관습이 존재하지 않는 문화권의 사람에게는 이런 행동이 의도하지 않은 것이며, 따라서 의사소통적이지 않을 것이다.</p></div>
+<div class="sent"><p class="en">In other words, a given piece of behaviour may be communicative to some of the participants and only informative to others.</p><p class="ko">즉, 특정 하나의 행동이 일부 참여자에게는 의사소통적일 수 있고 다른 참여자에게는 정보만 제공하는 것일 수도 있다.</p></div>
+  </div>
+  <p class="footnote">sole (신발) 밑창</p>
+  <div class="vocab"><div class="vocab-label">어휘</div><div class="vocab-grid"><div class="v-item"><span class="v-word">linguist</span><span class="v-mean">언어학자</span></div><div class="v-item"><span class="v-word">distinguish</span><span class="v-mean">구분하다, 구별하다</span></div><div class="v-item"><span class="v-word">convey</span><span class="v-mean">전달하다</span></div><div class="v-item"><span class="v-word">deliberate</span><span class="v-mean">의도적인</span></div><div class="v-item"><span class="v-word">blink</span><span class="v-mean">(눈) 깜빡임</span></div><div class="v-item"><span class="v-word">insult</span><span class="v-mean">모욕, 무례</span></div><div class="v-item"><span class="v-word">convention</span><span class="v-mean">관습, 관례</span></div><div class="v-item"><span class="v-word">intentionally</span><span class="v-mean">의도적으로</span></div><div class="v-item"><span class="v-word">involuntary</span><span class="v-mean">무의식적인</span></div><div class="v-item"><span class="v-word">interpret</span><span class="v-mean">해석하다</span></div><div class="v-item"><span class="v-word">assume</span><span class="v-mean">간주하다, 추정하다</span></div><div class="v-item"><span class="v-word">hence</span><span class="v-mean">따라서, 그러므로</span></div></div></div>
+</section>
+
+<section class="passage" id="p11">
+  <header class="p-head">
+    <div class="badge s-main"><span class="b-top">26<i>강</i></span><span class="b-bot">3<i>번</i></span></div>
+    <div class="p-head-text">
+      <div class="p-eyebrow s-main">본교재</div>
+      <h2 class="p-title">이야기가 인간의 공감 능력과 자아 인식에 미치는 영향</h2>
+      <div class="kw-row"><span class="kw">stories</span><span class="kw">universal</span><span class="kw">empathy</span><span class="kw">cooperative</span></div>
+    </div>
+    <div class="p-index">11</div>
+  </header>
+  <div class="body">
+    <div class="sent"><p class="en">Through stories we can explore the human condition and see how other people think.</p><p class="ko">이야기를 통해 우리는 인간의 조건을 탐구하고 다른 사람들이 어떻게 생각하는지 알 수 있다.</p></div>
+<div class="sent"><p class="en">This can affirm our own beliefs and perceptions, but it also challenges them.</p><p class="ko">이는 우리 자신의 신념과 인식을 확인해 줄 수도 있지만, 또한 그것들에 도전하기도 한다.</p></div>
+<div class="sent"><p class="en">Regardless of the language, there is something universal about what occurs in the brain at the point when we are processing narratives, triggering better self-awareness and empathy for others.</p><p class="ko">언어와 관계없이, 우리가 이야기를 처리하고 있는 시점에서 뇌에서 발생하는 것에는 보편적인 무언가가 있는데, 이는 더 나은 자아 인식과 타인에 대한 공감을 촉발한다.</p></div>
+<div class="sent"><p class="en">Psychologists scanned people listening to narratives in English, Farsi, and Mandarin, and found the same patterns of brain activation when people found meaning in the stories.</p><p class="ko">심리학자들은 영어, 페르시아어, 표준 중국어로 된 이야기를 듣고 있는 사람들을 스캔하여, 사람들이 이야기에서 의미를 발견할 때 동일한 패턴의 뇌 활성화가 일어나는 것을 발견했다.</p></div>
+<div class="sent"><p class="en">Other studies find that reading fiction significantly increases empathy toward others, including people of a different race or religion.</p><p class="ko">다른 연구에 따르면 소설 읽기는 다른 인종이나 종교를 가진 사람들을 포함하여 타인에 대한 공감을 크게 증가시킨다.</p></div>
+<div class="sent"><p class="en">And the more absorbed in a story a reader is, the more empathetically they behave in real life.</p><p class="ko">그리고 독자가 이야기에 더 몰입할수록 실제 생활에서 더 공감적으로 행동한다.</p></div>
+<div class="sent"><p class="en">For instance, if the researcher “accidentally” dropped his pens, those participants who had previously reported being “highly absorbed” in the story were about twice as likely to help pick up the pens.</p><p class="ko">예를 들어, 연구자가 ‘우연히’ 펜을 떨어뜨린 경우, 이전에 이야기에 ‘매우 몰입했다’고 보고한 참가자들이 펜을 줍는 데 도움을 줄 가능성이 약 2배 더 높았다.</p></div>
+<div class="sent"><p class="en">Another study concluded that literary fiction “uniquely engages the psychological processes needed to gain access to characters’ subjective experiences.”</p><p class="ko">또 다른 연구는 문학 소설이 ‘등장인물의 주관적인 경험에 접근하는 데 필요한 심리적 과정을 고유한 방식으로 작동하게 한다’고 결론 내렸다.</p></div>
+<div class="sent"><p class="en">That is to say, if you read novels, you can probably read emotions, vital skills for forming cooperative societies.</p><p class="ko">즉, 여러분이 소설을 읽으면, 아마도 협력적인 사회를 형성하는 데 매우 중요한 기술인 감정을 읽을 수 있을 것이다.</p></div>
+  </div>
+  <p class="footnote">affirm 확인하다 · empathy 공감 · Farsi 페르시아어</p>
+  <div class="vocab"><div class="vocab-label">어휘</div><div class="vocab-grid"><div class="v-item"><span class="v-word">perception</span><span class="v-mean">인식</span></div><div class="v-item"><span class="v-word">universal</span><span class="v-mean">보편적인</span></div><div class="v-item"><span class="v-word">Mandarin</span><span class="v-mean">표준 중국어</span></div><div class="v-item"><span class="v-word">absorbed</span><span class="v-mean">몰입한</span></div><div class="v-item"><span class="v-word">literary</span><span class="v-mean">문학의</span></div><div class="v-item"><span class="v-word">regardless of</span><span class="v-mean">~과 관계없이</span></div><div class="v-item"><span class="v-word">trigger</span><span class="v-mean">촉발하다</span></div><div class="v-item"><span class="v-word">activation</span><span class="v-mean">활성화</span></div><div class="v-item"><span class="v-word">empathetically</span><span class="v-mean">공감적으로</span></div><div class="v-item"><span class="v-word">subjective</span><span class="v-mean">주관적인</span></div></div></div>
+</section>
+
+<section class="passage" id="p12">
+  <header class="p-head">
+    <div class="badge s-main"><span class="b-top">27<i>강</i></span><span class="b-bot">2<i>번</i></span></div>
+    <div class="p-head-text">
+      <div class="p-eyebrow s-main">본교재</div>
+      <h2 class="p-title">자동차로 인한 교외 지역의 확장</h2>
+      <div class="kw-row"><span class="kw">automobiles</span><span class="kw">suburbs</span><span class="kw">urban planning</span><span class="kw">living model</span></div>
+    </div>
+    <div class="p-index">12</div>
+  </header>
+  <div class="body">
+    <div class="sent"><p class="en">The advent of automobiles drastically altered urban landscapes by enabling the growth of suburbs.</p><p class="ko">자동차의 출현은 교외의 성장을 가능하게 함으로써 도시 경관을 급격하게 변화시켰다.</p></div>
+<div class="sent"><p class="en">Cars provided individuals the ability to live farther from city centers, where land was cheaper and more abundant.</p><p class="ko">자동차는 사람들에게 토지가 더 저렴하고 더 많은, 도심으로부터 더 먼 곳에 살 수 있는 능력을 제공했다.</p></div>
+<div class="sent"><p class="en">This expansion created the modern suburb, characterized by residential zones separate from commercial and industrial areas, promoting a shift from high-density urban living to the spacious suburbs.</p><p class="ko">이러한 확장은 상업 및 산업 지역에서 분리된 주거 지역을 특징으로 하는 현대 교외 지역을 만들어 냈고, 고밀도 도시 생활에서 넓은 교외 지역으로의 이동을 촉진했다.</p></div>
+<div class="sent"><p class="en">The flexibility cars offered meant people could commute daily, uniting work, leisure, and homelife in new ways.</p><p class="ko">자동차가 제공한 유연성은 사람들이 매일 출퇴근할 수 있게 되어, 일과 여가와 가정생활을 새로운 방식으로 결합함을 의미했다.</p></div>
+<div class="sent"><p class="en">In response, urban planning evolved, placing emphasis on roads and highways to accommodate increased travel.</p><p class="ko">이에 따라 도시 계획은 늘어난 이동을 수용하기 위해 도로와 고속도로에 중점을 두는 방식으로 진화했다.</p></div>
+<div class="sent"><p class="en">This decentralization led to altered living patterns, encouraging families to seek homes in quieter, suburban environments while maintaining access to urban job markets.</p><p class="ko">이러한 분산은 생활 패턴의 변화를 가져왔고, 가정이 도시의 취업 시장에 대한 접근성을 유지하면서 더 조용한 교외 환경에 있는 주택을 찾도록 했다.</p></div>
+<div class="sent"><p class="en">The sprawling growth fueled demands for expanded infrastructure and services in these areas, bringing in new economic opportunities.</p><p class="ko">무질서하게 퍼져 나가는 확장은 이러한 지역의 사회 기반 시설과 서비스 확장에 대한 수요를 촉진하여, 새로운 경제적 기회를 가져왔다.</p></div>
+<div class="sent"><p class="en">Cars were instrumental in shaping this living model by significantly detaching home locations from places of employment and recreation.</p><p class="ko">자동차는 주거지를 직장 및 여가 장소로부터 크게 분리함으로써 이러한 생활 모델을 형성하는 데 중요한 역할을 했다.</p></div>
+  </div>
+  <p class="footnote">advent 출현 · sprawling 무질서하게 퍼져 나가는</p>
+  <div class="vocab"><div class="vocab-label">어휘</div><div class="vocab-grid"><div class="v-item"><span class="v-word">drastically</span><span class="v-mean">급격하게</span></div><div class="v-item"><span class="v-word">abundant</span><span class="v-mean">많은, 풍부한</span></div><div class="v-item"><span class="v-word">commercial</span><span class="v-mean">상업의</span></div><div class="v-item"><span class="v-word">high-density</span><span class="v-mean">고밀도의</span></div><div class="v-item"><span class="v-word">flexibility</span><span class="v-mean">유연성</span></div><div class="v-item"><span class="v-word">place emphasis on</span><span class="v-mean">~에 중점을 두다</span></div><div class="v-item"><span class="v-word">infrastructure</span><span class="v-mean">사회 기반 시설</span></div><div class="v-item"><span class="v-word">detach</span><span class="v-mean">분리하다</span></div><div class="v-item"><span class="v-word">alter</span><span class="v-mean">변화시키다</span></div><div class="v-item"><span class="v-word">residential</span><span class="v-mean">주거의</span></div><div class="v-item"><span class="v-word">promote</span><span class="v-mean">촉진하다</span></div><div class="v-item"><span class="v-word">spacious</span><span class="v-mean">넓은</span></div><div class="v-item"><span class="v-word">commute</span><span class="v-mean">출퇴근하다</span></div><div class="v-item"><span class="v-word">accommodate</span><span class="v-mean">수용하다</span></div><div class="v-item"><span class="v-word">instrumental</span><span class="v-mean">(어떤 일을 하는 데) 중요한</span></div></div></div>
+</section>
+
+<section class="passage" id="p13">
+  <header class="p-head">
+    <div class="badge s-main"><span class="b-top">28<i>강</i></span><span class="b-bot">3<i>번</i></span></div>
+    <div class="p-head-text">
+      <div class="p-eyebrow s-main">본교재</div>
+      <h2 class="p-title">성공과 실패의 중요도 평가</h2>
+      <div class="kw-row"><span class="kw">social psychology</span><span class="kw">failures</span><span class="kw">defensive response</span><span class="kw">successes</span><span class="kw">importance</span></div>
+    </div>
+    <div class="p-index">13</div>
+  </header>
+  <div class="body">
+    <div class="sent"><p class="en">Much research in social psychology has documented some of the key strategies that people rely upon in defending the belief I am good.</p><p class="ko">사회 심리학의 많은 연구는 사람들이 ‘나는 잘한다’라는 믿음을 방어할 때 의존하는 주요 전략 중 일부를 기록해 왔다.</p></div>
+<div class="sent"><p class="en">For example, when people perform poorly at something, they tend to trivialize their failures.</p><p class="ko">예를 들어, 사람들은 어떤 일을 잘하지 못하면 자신들의 실패를 대수롭지 않게 여기는 경향이 있다.</p></div>
+<div class="sent"><p class="en">This trivialization disarms those failures and prevents them from overwriting their life stories.</p><p class="ko">이러한 경시는 그 실패를 무력화시키고, 그것이 그들의 인생 이야기를 다시 바꿔 쓰지 못하게 막는다.</p></div>
+<div class="sent"><p class="en">Imagine, say, that someone fails a calculus test.</p><p class="ko">예를 들어, 누군가가 미적분학 시험에 낙제하는 것을 상상해 보라.</p></div>
+<div class="sent"><p class="en">A common defensive response is to conclude that this test was just not that important to them.</p><p class="ko">흔한 방어적 반응은 이 시험이 자신에게 그저 별로 중요하지 않았다고 결론짓는 것이다.</p></div>
+<div class="sent"><p class="en">They may say to themselves, “Who cares about calculus anyway. I’m not going to become a mathematician.”</p><p class="ko">그들은 자기 자신에게 “어찌 되었든 미적분학을 누가 신경 쓰겠어. 내가 수학자가 될 것도 아닌데.”라고 말할 수도 있다.</p></div>
+<div class="sent"><p class="en">In contrast, people will typically show the precise opposite pattern for their successes and will interpret those events as being of outsize importance.</p><p class="ko">대조적으로, 사람들은 전형적으로 자신의 성공에 관해서 정확히 반대 양상을 보이고, 그 사건들을 엄청나게 중요하다고 해석할 것이다.</p></div>
+<div class="sent"><p class="en">So if someone aces a calculus test, they may think to themselves about how crucial calculus is for their future career success and how it’s key to getting into graduate school or getting a highly desired job as an engineer or a financial analyst.</p><p class="ko">따라서 만약 누군가가 미적분학 시험을 잘 친다면, 그들은 자신의 미래의 직업적 성공을 위해 미적분학이 얼마나 중요한지, 그리고 그것이 대학원에 입학하거나 공학자나 금융 분석가와 같이 매우 선망받는 직업을 얻는 데 어떻게 핵심적인지에 관해 혼자 생각할 수도 있다.</p></div>
+<div class="sent"><p class="en">By titrating how importantly people view their successes and failures, they can shape their emotional reactions to these events in a way that enables them to tell a more convincing story that I am good.</p><p class="ko">자신의 성공과 실패를 중요하게 보는 정도를 조정함으로써, 사람들은 이러한 사건에 대한 감정적 반응을 자신들이 ‘나는 잘한다’라는 더 설득력 있는 이야기를 할 수 있게 하는 방식으로 형성할 수 있다.</p></div>
+  </div>
+  <p class="footnote">trivialize 대수롭지 않게 여기다 · calculus 미적분학 · titrate 조정하다</p>
+  <div class="vocab"><div class="vocab-label">어휘</div><div class="vocab-grid"><div class="v-item"><span class="v-word">strategy</span><span class="v-mean">전략</span></div><div class="v-item"><span class="v-word">overwrite</span><span class="v-mean">바꿔 쓰다, 덮어 쓰다</span></div><div class="v-item"><span class="v-word">interpret</span><span class="v-mean">해석하다</span></div><div class="v-item"><span class="v-word">convincing</span><span class="v-mean">설득력 있는</span></div><div class="v-item"><span class="v-word">disarm</span><span class="v-mean">무력화시키다</span></div><div class="v-item"><span class="v-word">defensive</span><span class="v-mean">방어적인</span></div><div class="v-item"><span class="v-word">outsize</span><span class="v-mean">엄청나게 큰</span></div></div></div>
+</section>
+
+<section class="passage" id="p14">
+  <header class="p-head">
+    <div class="badge s-main"><span class="b-top">29<i>강</i></span><span class="b-bot">2<i>번</i></span></div>
+    <div class="p-head-text">
+      <div class="p-eyebrow s-main">본교재</div>
+      <h2 class="p-title">인터넷이 바꾼 패션 시장과 소비자 행동</h2>
+      <div class="kw-row"><span class="kw">internet</span><span class="kw">demand</span><span class="kw">balance of power</span><span class="kw">social media</span><span class="kw">exclusive pieces</span></div>
+    </div>
+    <div class="p-index">14</div>
+  </header>
+  <div class="body">
+    <div class="sent"><p class="en">The internet has transformed the fashion marketplace, making it increasingly difficult to predict the demand for the selling season.</p><p class="ko">인터넷은 패션 시장을 변형시키면서, 판매 시즌의 수요를 예측하기가 점점 더 어려워지게 했다.</p></div>
+<div class="sent"><p class="en">Consumers can browse for product information and prices and gain comparative information almost instantaneously, making them more informed than ever before, transferring the balance of power from the retailer to the customer.</p><p class="ko">소비자는 제품 정보와 가격을 검색하여 거의 즉시 비교 정보를 얻을 수 있어서, 그 어느 때보다 더 많이 알게 되고, 그 결과 힘의 균형이 소매업자에게서 고객에게로 옮겨 간다.</p></div>
+<div class="sent"><p class="en">This is exacerbated by open and real-time access to fashion shows, facilitated through livestreaming, coupled with social media access to celebrity looks and lifestyles and the sharing of all aspects of life on social media.</p><p class="ko">이것은 실시간 방송을 통해 용이해진 패션쇼에 대한 공개된 실시간 접근으로 심화되는데, 이는 유명인의 외모와 생활 방식을 소셜 미디어를 통해 접하는 것 및 삶의 모든 측면을 소셜 미디어에서 공유하는 것과 결합된다.</p></div>
+<div class="sent"><p class="en">Consumers use fashion choices to express their individual style and personality, especially those promoting ‘brand me’ on social media.</p><p class="ko">소비자들은 자신의 개별 스타일과 개성을 표현하기 위해 패션 선택을 활용하는데, 특히 소셜 미디어에서 ‘자기 브랜드화’를 꾀하는 소비자들이 그러하다.</p></div>
+<div class="sent"><p class="en">The traditional two-season offer is no longer seen as enough, with consumers demanding new products throughout the whole year.</p><p class="ko">전통적인 두 시즌(봄·여름, 가을·겨울) 상품 제공은 더 이상 충분한 것으로 여겨지지 않으며, 소비자들은 일 년 내내 새로운 제품을 요구한다.</p></div>
+<div class="sent"><p class="en">This creates a problem for fashion retailers as many consumers are looking for more exclusive pieces to differentiate themselves, forcing up the desire for trend-led ever more rapidly changing styles, while still demanding affordable prices.</p><p class="ko">이것은 패션 소매업체에게 문제가 되는데, 많은 소비자들이 자신을 차별화하기 위해 더 독특한 제품을 찾고 있어서 트렌드 주도의 점점 더 빠르게 변하는 스타일에 대한 욕구를 끌어올리면서도, 여전히 합리적인 가격을 요구하기 때문이다.</p></div>
+  </div>
+  <p class="footnote">browse 검색하다 · exacerbate 심화시키다</p>
+  <div class="vocab"><div class="vocab-label">어휘</div><div class="vocab-grid"><div class="v-item"><span class="v-word">transform</span><span class="v-mean">변형시키다, 바꾸다</span></div><div class="v-item"><span class="v-word">comparative</span><span class="v-mean">비교의</span></div><div class="v-item"><span class="v-word">transfer</span><span class="v-mean">옮기다, 이동하다</span></div><div class="v-item"><span class="v-word">facilitate</span><span class="v-mean">용이하게 하다</span></div><div class="v-item"><span class="v-word">celebrity</span><span class="v-mean">유명인</span></div><div class="v-item"><span class="v-word">differentiate</span><span class="v-mean">차별화하다</span></div><div class="v-item"><span class="v-word">affordable</span><span class="v-mean">(가격이) 합리적인</span></div><div class="v-item"><span class="v-word">marketplace</span><span class="v-mean">시장</span></div><div class="v-item"><span class="v-word">instantaneously</span><span class="v-mean">즉시</span></div><div class="v-item"><span class="v-word">retailer</span><span class="v-mean">소매업자, 소매상</span></div><div class="v-item"><span class="v-word">livestreaming</span><span class="v-mean">(인터넷) 실시간 방송</span></div><div class="v-item"><span class="v-word">exclusive</span><span class="v-mean">독특한, 유일한</span></div><div class="v-item"><span class="v-word">force up</span><span class="v-mean">올리다</span></div></div></div>
+</section>
+
+<section class="passage" id="p15">
+  <header class="p-head">
+    <div class="badge s-main"><span class="b-top">30<i>강</i></span><span class="b-bot">1<i>번</i></span></div>
+    <div class="p-head-text">
+      <div class="p-eyebrow s-main">본교재</div>
+      <h2 class="p-title">영양소의 적정량 섭취</h2>
+      <div class="kw-row"><span class="kw">moderation</span><span class="kw">extremes</span><span class="kw">nutrient</span><span class="kw">healthful diet</span></div>
+    </div>
+    <div class="p-index">15</div>
+  </header>
+  <div class="body">
+    <div class="sent"><p class="en">Not too much or too little — that’s what moderation means.</p><p class="ko">너무 많지도 적지도 않게, 그것이 바로 적당함이 의미하는 것이다.</p></div>
+<div class="sent"><p class="en">Moderation does not mean that you have to eliminate low-nutrient-density foods from your diet, such as soft drinks and candy, but rather that you can include them occasionally.</p><p class="ko">적당함이란 탄산음료와 사탕 같은 낮은 영양 밀도 음식을 식단에서 완전히 배제해야 한다는 것이 아니라, 오히려 그런 음식을 가끔 포함할 수 있다는 의미이다.</p></div>
+<div class="sent"><p class="en">Moderation entails not taking anything to extremes.</p><p class="ko">적당함이란 어떤 것이든 극단적으로 섭취하지 않는 것을 수반한다.</p></div>
+<div class="sent"><p class="en">You probably have heard that vitamin C has positive effects, but that doesn’t mean huge doses of this essential nutrient are appropriate for you.</p><p class="ko">여러분은 아마 비타민 C가 긍정적인 효과가 있다고 들어봤겠지만, 그것이 이 필수 영양소의 엄청난 복용량이 여러분에게 적절하다는 의미는 아니다.</p></div>
+<div class="sent"><p class="en">It’s also important to remember that substances that are healthful in small amounts can sometimes be dangerous in large quantities.</p><p class="ko">소량으로는 건강에 좋은 물질도 다량으로 섭취하면 때때로 위험할 수 있다는 점을 기억하는 것도 중요하다.</p></div>
+<div class="sent"><p class="en">For example, the body needs zinc for hundreds of chemical reactions, including those that support normal growth, development, and immune function.</p><p class="ko">예를 들어, 신체는 정상적인 성장, 발달, 그리고 면역 기능을 지원하는 화학 반응을 포함하여 수백 가지의 화학 반응을 위해 아연을 필요로 한다.</p></div>
+<div class="sent"><p class="en">Too much zinc, however, can cause deficiency of copper, another essential mineral, which can lead to damaged immune function.</p><p class="ko">그러나 너무 많은 아연 섭취는 또 다른 필수 미네랄인 구리의 결핍을 초래할 수 있으며, 이는 면역 기능 손상으로 이어질 수 있다.</p></div>
+<div class="sent"><p class="en">Being moderate in your diet means that you do not restrict or completely eliminate any one type of food, but rather that all types of food can fit into a healthful diet.</p><p class="ko">여러분의 식단에서 적당하다는 것은 어떤 한 종류의 음식을 제한하거나 완전히 없애는 것이 아니라, 오히려 모든 종류의 음식이 건강한 식단에 들어갈 수 있다는 것을 의미한다.</p></div>
+  </div>
+  <p class="footnote">entail 수반하다 · zinc 아연</p>
+  <div class="vocab"><div class="vocab-label">어휘</div><div class="vocab-grid"><div class="v-item"><span class="v-word">moderation</span><span class="v-mean">적당함, 절제</span></div><div class="v-item"><span class="v-word">occasionally</span><span class="v-mean">가끔</span></div><div class="v-item"><span class="v-word">nutrient</span><span class="v-mean">영양소</span></div><div class="v-item"><span class="v-word">substance</span><span class="v-mean">물질</span></div><div class="v-item"><span class="v-word">immune</span><span class="v-mean">면역의</span></div><div class="v-item"><span class="v-word">restrict</span><span class="v-mean">제한하다</span></div><div class="v-item"><span class="v-word">eliminate</span><span class="v-mean">배제하다</span></div><div class="v-item"><span class="v-word">dose</span><span class="v-mean">복용량</span></div><div class="v-item"><span class="v-word">appropriate</span><span class="v-mean">적절한</span></div><div class="v-item"><span class="v-word">normal</span><span class="v-mean">정상적인</span></div><div class="v-item"><span class="v-word">deficiency</span><span class="v-mean">결핍</span></div></div></div>
+</section>
+
+<section class="passage" id="p16">
+  <header class="p-head">
+    <div class="badge s-main"><span class="b-top">30<i>강</i></span><span class="b-bot">2<i>번</i></span></div>
+    <div class="p-head-text">
+      <div class="p-eyebrow s-main">본교재</div>
+      <h2 class="p-title">특정 상황에 자동 반응하는 식이 행동</h2>
+      <div class="kw-row"><span class="kw">dietary behaviors</span><span class="kw">situation</span><span class="kw">social environment</span></div>
+    </div>
+    <div class="p-index">16</div>
+  </header>
+  <div class="body">
+    <div class="sent"><p class="en">Dietary behaviors are, in large part, the consequence of automatic responses to a particular situation with food, many of which lead to increased caloric consumption and poor dietary choices.</p><p class="ko">식이 행동은 대개 음식과 관련된 특정 상황에 대한 자동적인 반응의 결과이며, 그것 중 많은 것이 칼로리 섭취 증가와 좋지 않은 음식 선택으로 이어진다.</p></div>
+<div class="sent"><p class="en">Individuals are subject to inherent cognitive limitations and mostly lack the capacity to consistently recognize, ignore, or resist contextual cues that encourage eating.</p><p class="ko">사람들은 선천적인 인지적 한계에 영향을 받으며, 먹는 것을 유도하는 상황적 단서를 일관되게 인식하거나 무시하거나 저항할 능력이 대부분 부족하다.</p></div>
+<div class="sent"><p class="en">Take, for example, going to the movies.</p><p class="ko">예를 들어 영화 관람을 생각해 보라.</p></div>
+<div class="sent"><p class="en">For many, a night at the movies also means sharing popcorn, candy, and soda.</p><p class="ko">많은 사람에게 영화관에서 보내는 저녁은 팝콘과 사탕과 탄산음료를 함께 나눠 먹는 것을 의미하기도 한다.</p></div>
+<div class="sent"><p class="en">People often cannot resist this learned indulgence and are encouraged by the environment to eat a particular food.</p><p class="ko">사람들은 흔히 이러한 학습된 탐닉을 거부하지 못하고 환경의 부추김을 받아 특정 음식을 먹게 된다.</p></div>
+<div class="sent"><p class="en">Another example is eating potato chips or peanuts that have been set out during a friendly card game or conversation with others.</p><p class="ko">또 다른 예는 친목 차원의 카드 게임이나 다른 사람들과의 대화 중에 차려져 있는 감자칩이나 땅콩을 먹는 것이다.</p></div>
+<div class="sent"><p class="en">People often consume snacks not because they are hungry, but because they are prompted by the social environment, which encourages them to eat.</p><p class="ko">사람들은 흔히 배가 고파서가 아니라 먹도록 유도하는 사회적 환경에 의해 자극을 받기 때문에 간식을 먹게 된다.</p></div>
+<div class="sent"><p class="en">Similarly, grocery stores and restaurants have discovered the profits in suggestive selling, a sales technique where the customer is encouraged to make an additional purchase by taking advantage of a two-for-one sale or special discount.</p><p class="ko">마찬가지로 식료품점과 음식점은 제안 판매, 즉 한 개 가격에 두 개 행사나 특별 할인을 이용하여 고객이 추가 구매를 하도록 조장하는 판매 기술에서 이익을 발견했다.</p></div>
+<div class="sent"><p class="en">Grocery stores often use placement of items to encourage impulse buying.</p><p class="ko">식료품점은 흔히 충동구매를 유도하기 위해 상품 배치를 활용한다.</p></div>
+  </div>
+  <p class="footnote">indulgence 탐닉</p>
+  <div class="vocab"><div class="vocab-label">어휘</div><div class="vocab-grid"><div class="v-item"><span class="v-word">dietary</span><span class="v-mean">식이의, 음식의</span></div><div class="v-item"><span class="v-word">consumption</span><span class="v-mean">섭취</span></div><div class="v-item"><span class="v-word">cognitive</span><span class="v-mean">인지적인</span></div><div class="v-item"><span class="v-word">consistently</span><span class="v-mean">일관되게</span></div><div class="v-item"><span class="v-word">set out</span><span class="v-mean">(음식을) 차리다</span></div><div class="v-item"><span class="v-word">suggestive</span><span class="v-mean">제안하는</span></div><div class="v-item"><span class="v-word">placement</span><span class="v-mean">배치</span></div><div class="v-item"><span class="v-word">consequence</span><span class="v-mean">결과</span></div><div class="v-item"><span class="v-word">inherent</span><span class="v-mean">선천적인</span></div><div class="v-item"><span class="v-word">capacity</span><span class="v-mean">능력</span></div><div class="v-item"><span class="v-word">contextual</span><span class="v-mean">상황적인</span></div><div class="v-item"><span class="v-word">prompt</span><span class="v-mean">자극하다</span></div><div class="v-item"><span class="v-word">purchase</span><span class="v-mean">구입</span></div><div class="v-item"><span class="v-word">impulse</span><span class="v-mean">충동</span></div></div></div>
+</section>
+
+<section class="passage" id="p17">
+  <header class="p-head">
+    <div class="badge s-t1"><span class="b-top">T1<i></i></span><span class="b-bot">6<i>번</i></span></div>
+    <div class="p-head-text">
+      <div class="p-eyebrow s-t1">Test 1</div>
+      <h2 class="p-title">새로운 식품 기술 도입의 방해 요소</h2>
+      <div class="kw-row"><span class="kw">confusion</span><span class="kw">gaps</span><span class="kw">literacy</span><span class="kw">technologies</span><span class="kw">hinder</span></div>
+    </div>
+    <div class="p-index">17</div>
+  </header>
+  <div class="body">
+    <div class="sent"><p class="en">When we were investigating why Americans valued meat so much, we found widespread confusion among consumers about which foods are healthy and sustainable.</p><p class="ko">우리가 미국인들이 육류를 왜 그렇게 중요하게 여기는지를 조사하던 중, 우리는 어떤 식품이 건강하고 지속 가능한지에 관한 소비자들 사이에서 광범위한 혼란을 발견했다.</p></div>
+<div class="sent"><p class="en">As part of the project, we asked consumers to sort different foods in any way they thought they should be grouped.</p><p class="ko">프로젝트의 일환으로, 우리는 소비자들에게 다양한 식품을 그들이 묶여야 한다고 생각하는 어떤 방식으로라도 분류해 달라고 요청했다.</p></div>
+<div class="sent"><p class="en">Participants ended up dividing foods into groups such as fruits, vegetables, and dairy.</p><p class="ko">참가자들은 결국 식품을 과일, 채소, 유제품과 같은 그룹으로 나누게 되었다.</p></div>
+<div class="sent"><p class="en">However, most consumers didn’t know how to sort plant-based “milks” and meat alternatives.</p><p class="ko">그러나 대부분의 소비자는 식물성 ‘우유’와 육류 대체 식품을 분류하는 방법을 몰랐다.</p></div>
+<div class="sent"><p class="en">Interestingly, they didn’t consider them as part of any typical food group.</p><p class="ko">흥미롭게도, 그들은 그것들을 어느 일반적인 식품군의 일부로 간주하지 않았다.</p></div>
+<div class="sent"><p class="en">In addition, most people still don’t understand (or trust) lab-grown or cultured meats.</p><p class="ko">또한, 대부분의 사람은 실험실에서 기르거나 배양한 고기를 여전히 이해하지(혹은 신뢰하지) 못한다.</p></div>
+<div class="sent"><p class="en">The reaction to lab-grown meats will likely be similar to the often negative reactions to and suspicions of genetically modified foods when they first came on the market.</p><p class="ko">실험실에서 기른 육류에 대한 반응은 유전자 변형 식품이 처음 시장에 나왔을 때 그것에 대한 흔한 부정적인 반응 및 의심과 아마 비슷할 것이다.</p></div>
+<div class="sent"><p class="en">These gaps in literacy of emerging technologies hinder the successful implementation of products that could have environmental and health benefits.</p><p class="ko">이러한 새로 나타나는 기술에 대한 지식의 격차는 환경적 이점과 건강상 이점을 가질 수 있는 제품의 성공적인 도입을 방해한다.</p></div>
+  </div>
+  <p class="footnote">hinder 방해하다 · implementation 도입</p>
+  <div class="vocab"><div class="vocab-label">어휘</div><div class="vocab-grid"><div class="v-item"><span class="v-word">confusion</span><span class="v-mean">혼란</span></div><div class="v-item"><span class="v-word">sort</span><span class="v-mean">분류하다</span></div><div class="v-item"><span class="v-word">alternative</span><span class="v-mean">대체물</span></div><div class="v-item"><span class="v-word">cultured</span><span class="v-mean">배양한</span></div><div class="v-item"><span class="v-word">genetically modified</span><span class="v-mean">유전자 변형[조작]의</span></div><div class="v-item"><span class="v-word">emerging</span><span class="v-mean">새로 나타나는</span></div><div class="v-item"><span class="v-word">sustainable</span><span class="v-mean">지속 가능한</span></div><div class="v-item"><span class="v-word">dairy</span><span class="v-mean">유제품</span></div><div class="v-item"><span class="v-word">typical</span><span class="v-mean">일반적인</span></div><div class="v-item"><span class="v-word">suspicion</span><span class="v-mean">의심</span></div><div class="v-item"><span class="v-word">literacy</span><span class="v-mean">지식, 능력</span></div><div class="v-item"><span class="v-word">benefit</span><span class="v-mean">이점</span></div></div></div>
+</section>
+
+<section class="passage" id="p18">
+  <header class="p-head">
+    <div class="badge s-t1"><span class="b-top">T1<i></i></span><span class="b-bot">14<i>번</i></span></div>
+    <div class="p-head-text">
+      <div class="p-eyebrow s-t1">Test 1</div>
+      <h2 class="p-title">개념적 범주에 대한 부정적 태도</h2>
+      <div class="kw-row"><span class="kw">cheese</span><span class="kw">dislikes</span><span class="kw">experience</span><span class="kw">belief</span><span class="kw">category</span></div>
+    </div>
+    <div class="p-index">18</div>
+  </header>
+  <div class="body">
+    <div class="sent"><p class="en">If you told me that you don’t like sharp cheeses, I would believe you.</p><p class="ko">만약 여러분이 강한 풍미의 치즈를 싫어한다고 말한다면, 나는 여러분을 믿을 것이다.</p></div>
+<div class="sent"><p class="en">If you said that you don’t like the texture of very soft cheeses, I would pity you, but I would believe you.</p><p class="ko">만약 여러분이 매우 부드러운 치즈의 식감을 좋아하지 않는다고 말한다면, 나는 여러분을 안타까워할지라도 믿을 것이다.</p></div>
+<div class="sent"><p class="en">But if you say that you don’t like any cheese, I don’t believe you because cheeses simply don’t taste, look, or feel the same.</p><p class="ko">그러나 만약 여러분이 ‘어떤’ 치즈도 좋아하지 않는다고 말한다면, 나는 여러분을 믿지 않을 것인데, 치즈는 맛, 생김새, 혹은 감촉이 결코 똑같지 않기 때문이다.</p></div>
+<div class="sent"><p class="en">What my friend dislikes is something being called “cheese.”</p><p class="ko">내 친구가 싫어하는 것은 ‘치즈’라고 불리는 어떤 것이다.</p></div>
+<div class="sent"><p class="en">I’m sure that he had a bad cheese experience in childhood.</p><p class="ko">나는 그가 어린 시절에 좋지 않은 치즈에 대한 경험을 했을 것이라고 확신한다.</p></div>
+<div class="sent"><p class="en">He ate something he didn’t like and learned that “cheese” is bad.</p><p class="ko">그는 자신이 좋아하지 않는 무언가를 먹고 ‘치즈’는 별로라는 것을 알게 되었다.</p></div>
+<div class="sent"><p class="en">With that negative attitude, he quickly rejected anything else called “cheese” (and very likely did not have a wide experience with cheeses anyway), reinforcing his belief that “cheese” is bad.</p><p class="ko">그 부정적인 태도로 인해, 그는 ‘치즈’라고 불리는 그 외 어떤 것이든 즉각적으로 거부하면서(그리고 어쨌든 치즈에 관한 폭넓은 경험이 없을 가능성이 매우 높은데), ‘치즈’는 별로라는 믿음을 강화했다.</p></div>
+<div class="sent"><p class="en">As a result, this friend, who is in other respects normal, cannot bear to eat anything that he believes is called “cheese.”</p><p class="ko">그 결과, 다른 면에서는 정상적인 이 친구는 자신이 ‘치즈’로 불린다고 믿는 어떤 것이든 먹는 걸 견딜 수가 없다.</p></div>
+<div class="sent"><p class="en">He actually thinks that there is some flavor or property of cheese that makes it taste bad to him.</p><p class="ko">그는 실제로 치즈의 어떤 풍미나 특성이 있어서 자신에게 치즈가 맛이 없게 만든다고 생각한다.</p></div>
+<div class="sent"><p class="en">But that is not the case: cheeses don’t share a particular texture or flavor or source.</p><p class="ko">그러나 그것은 사실이 아닌데, 치즈는 특정 식감이나 맛 혹은 원료를 공유하지 않는다.</p></div>
+<div class="sent"><p class="en">He hates the category, not the actual stuff.</p><p class="ko">그는 그 범주를 싫어하는 것이지, 실제 그 물질을 싫어하는 것이 아니다.</p></div>
+  </div>
+  
+  <div class="vocab"><div class="vocab-label">어휘</div><div class="vocab-grid"><div class="v-item"><span class="v-word">sharp</span><span class="v-mean">(맛이나 향이) 강한</span></div><div class="v-item"><span class="v-word">bear to do</span><span class="v-mean">~하는 것을 견디다</span></div><div class="v-item"><span class="v-word">source</span><span class="v-mean">원료</span></div><div class="v-item"><span class="v-word">reinforce</span><span class="v-mean">강화하다</span></div><div class="v-item"><span class="v-word">property</span><span class="v-mean">특성</span></div></div></div>
+</section>
+
+<section class="passage" id="p19">
+  <header class="p-head">
+    <div class="badge s-t1"><span class="b-top">T1<i></i></span><span class="b-bot">15<i>번</i></span></div>
+    <div class="p-head-text">
+      <div class="p-eyebrow s-t1">Test 1</div>
+      <h2 class="p-title">감정의 보편성</h2>
+      <div class="kw-row"><span class="kw">variation</span><span class="kw">emotions</span><span class="kw">innate</span><span class="kw">universal</span></div>
+    </div>
+    <div class="p-index">19</div>
+  </header>
+  <div class="body">
+    <div class="sent"><p class="en">The issue of cultural variation in emotions has been controversial.</p><p class="ko">감정에 있어 문화적 차이의 문제는 논쟁의 대상이 되어 왔다.</p></div>
+<div class="sent"><p class="en">At first, it was widely believed that different cultures produced radically different emotional states, so that a person from one culture could not even begin to understand what someone from another culture was feeling.</p><p class="ko">처음에는, 서로 다른 문화가 근본적으로 서로 다른 감정 상태를 만들어 내기 때문에, 한 문화에 속한 사람은 다른 문화에 속한 사람이 느끼고 있는 것을 이해하기 시작조차 할 수 없다고 널리 믿어졌다.</p></div>
+<div class="sent"><p class="en">This view received a severe blow from evidence that people from very different cultures could translate emotion words effectively and even recognize facial expressions of emotion.</p><p class="ko">이 관점은 매우 다른 문화에 속한 사람이 감정 어휘를 효과적으로 번역할 수 있고 심지어 감정의 표정을 인식할 수 있다는 증거로 인해 심각한 타격을 입었다.</p></div>
+<div class="sent"><p class="en">A highly influential research program by Paul Ekman and his associates began with photographs of facial expressions that Americans would easily recognize as expressing different basic emotions: angry, sad, happy, and the like.</p><p class="ko">Paul Ekman과 그의 동료들이 수행한 매우 영향력 있는 연구 프로그램은 미국인이 분노, 슬픔, 행복 등과 같은 서로 다른 기본 감정을 표현하는 것으로 쉽게 인식할 수 있는 표정 사진으로 시작했다.</p></div>
+<div class="sent"><p class="en">Ekman and his group traveled all over the world showing the photographs to people in widely different cultures, including even some distant tribes that had had almost no contact with Western civilization.</p><p class="ko">Ekman과 그의 연구팀은 서구 문명과 거의 접촉한 적이 없었던 일부 오지의 부족까지 포함하여 매우 다른 문화권의 사람들에게 그 사진을 보여주면서 전 세계를 돌아다녔다.</p></div>
+<div class="sent"><p class="en">By and large, most people in every culture recognized the emotions expressed in those American faces.</p><p class="ko">대체로, 모든 문화권의 대부분 사람은 그 미국인 얼굴에 표현된 감정을 인식했다.</p></div>
+<div class="sent"><p class="en">These results convinced most doubters that some aspects of emotions are innate and universal.</p><p class="ko">이러한 결과는 대부분의 회의론자에게 감정의 어떤 측면은 타고나는 것이며 보편적이라는 것을 납득시켰다.</p></div>
+  </div>
+  
+  <div class="vocab"><div class="vocab-label">어휘</div><div class="vocab-grid"><div class="v-item"><span class="v-word">variation</span><span class="v-mean">차이</span></div><div class="v-item"><span class="v-word">state</span><span class="v-mean">상태</span></div><div class="v-item"><span class="v-word">blow</span><span class="v-mean">타격</span></div><div class="v-item"><span class="v-word">effectively</span><span class="v-mean">효과적으로</span></div><div class="v-item"><span class="v-word">influential</span><span class="v-mean">영향력 있는</span></div><div class="v-item"><span class="v-word">contact</span><span class="v-mean">접촉, 접속</span></div><div class="v-item"><span class="v-word">innate</span><span class="v-mean">타고난</span></div><div class="v-item"><span class="v-word">controversial</span><span class="v-mean">논쟁의 대상인</span></div><div class="v-item"><span class="v-word">severe</span><span class="v-mean">심각한</span></div><div class="v-item"><span class="v-word">translate</span><span class="v-mean">번역하다</span></div><div class="v-item"><span class="v-word">recognize</span><span class="v-mean">인식하다</span></div><div class="v-item"><span class="v-word">distant</span><span class="v-mean">(거리가) 먼</span></div><div class="v-item"><span class="v-word">convince</span><span class="v-mean">납득시키다</span></div><div class="v-item"><span class="v-word">universal</span><span class="v-mean">보편적인</span></div></div></div>
+</section>
+
+<section class="passage" id="p20">
+  <header class="p-head">
+    <div class="badge s-t1"><span class="b-top">T1<i></i></span><span class="b-bot">16<i>번</i></span></div>
+    <div class="p-head-text">
+      <div class="p-eyebrow s-t1">Test 1</div>
+      <h2 class="p-title">논리와 관찰을 결합한 갈릴레오</h2>
+      <div class="kw-row"><span class="kw">Galileo</span><span class="kw">blend</span><span class="kw">logic</span><span class="kw">observation</span></div>
+    </div>
+    <div class="p-index">20</div>
+  </header>
+  <div class="body">
+    <div class="sent"><p class="en">Good thinkers rarely limit themselves to a single way of understanding the world.</p><p class="ko">뛰어난 사고를 하는 사람들은 세상을 이해하는 단 하나의 방식에 자신을 가두는 일이 거의 없다.</p></div>
+<div class="sent"><p class="en">For example, when Galileo finally got around to doing some empirical studies of gravity, he was plagued by the inaccuracies of the current technology of measurement.</p><p class="ko">예를 들어, 갈릴레오가 마침내 중력에 관한 어떤 실증 연구를 하게 되었을 때, 그는 당시 측정 기술의 부정확성에 시달렸다.</p></div>
+<div class="sent"><p class="en">Instead of waiting a couple of hundred years for the invention of a good stopwatch, he slowed things down by studying the behavior of bodies rolling down inclined planes.</p><p class="ko">좋은 스톱워치가 발명되기를 수백 년 동안 기다리기보다는, 그는 경사면을 따라 굴러가는 물체의 움직임을 연구함으로써 낙하 운동의 속도를 늦췄다.</p></div>
+<div class="sent"><p class="en">By doing so, Galileo was able to demonstrate quite convincingly that heavy and light objects “fell” at the same rate.</p><p class="ko">그렇게 함으로써, 갈릴레오는 무거운 물체와 가벼운 물체가 같은 속도로 ‘떨어진다’라는 것을 꽤 설득력 있게 입증할 수 있었다.</p></div>
+<div class="sent"><p class="en">In addition, he was able to show something more subtle and perhaps more important.</p><p class="ko">게다가, 그는 더 미묘하고 아마도 더 중요한 것을 보여줄 수 있었다.</p></div>
+<div class="sent"><p class="en">Things don’t simply fall at a constant rate: they constantly accelerate.</p><p class="ko">물체는 그저 일정한 속도로 떨어지는 것이 아니며, 계속 속도가 높아진다.</p></div>
+<div class="sent"><p class="en">Of course, accepting Galileo’s conclusions requires us to make some logical inferences about the compatibility of rolling and falling, but this is exactly the point.</p><p class="ko">물론, 갈릴레오의 결론을 받아들이는 데 우리는 굴러감과 낙하의 양립 가능성에 관한 어떤 논리적 추론을 해야 하지만, 이것이 바로 핵심이다.</p></div>
+<div class="sent"><p class="en">Galileo was not simply a good logician or a good observer.</p><p class="ko">갈릴레오는 그저 훌륭한 논리학자이거나 훌륭한 관찰자가 아니었다.</p></div>
+<div class="sent"><p class="en">One of his unique talents was his ability to blend logic and observation into a seamless set of arguments that could knock someone’s socks off (and predict how quickly they would fall to the floor).</p><p class="ko">그의 독특한 재능 중 하나는 논리와 관찰을 누군가의 양말을 벗겨 날려 버릴 수 있는 아주 매끄러운 일련의 주장으로 결합하는 능력이었다(그리고 그것들이 얼마나 빨리 바닥에 떨어질지 예측할 수 있는).</p></div>
+  </div>
+  <p class="footnote">empirical 실증적인 · plague 시달리게 하다 · seamless 아주 매끄러운</p>
+  <div class="vocab"><div class="vocab-label">어휘</div><div class="vocab-grid"><div class="v-item"><span class="v-word">get around to doing</span><span class="v-mean">마침내 ~하게 되다</span></div><div class="v-item"><span class="v-word">inclined</span><span class="v-mean">경사진</span></div><div class="v-item"><span class="v-word">subtle</span><span class="v-mean">미묘한</span></div><div class="v-item"><span class="v-word">accelerate</span><span class="v-mean">속도가 높아지다</span></div><div class="v-item"><span class="v-word">compatibility</span><span class="v-mean">양립 가능성</span></div><div class="v-item"><span class="v-word">inaccuracy</span><span class="v-mean">부정확성</span></div><div class="v-item"><span class="v-word">convincingly</span><span class="v-mean">설득력 있게</span></div><div class="v-item"><span class="v-word">constant</span><span class="v-mean">일정한, 계속되는</span></div><div class="v-item"><span class="v-word">inference</span><span class="v-mean">추론</span></div><div class="v-item"><span class="v-word">blend</span><span class="v-mean">결합[조합]하다</span></div></div></div>
+</section>
+
+<section class="passage" id="p21">
+  <header class="p-head">
+    <div class="badge s-t1"><span class="b-top">T1<i></i></span><span class="b-bot">17<i>번</i></span></div>
+    <div class="p-head-text">
+      <div class="p-eyebrow s-t1">Test 1</div>
+      <h2 class="p-title">소비 유도를 위한 부가적 가치</h2>
+      <div class="kw-row"><span class="kw">consumers</span><span class="kw">emotional charge</span><span class="kw">plus-one incentives</span><span class="kw">rationalization</span></div>
+    </div>
+    <div class="p-index">21</div>
+  </header>
+  <div class="body">
+    <div class="sent"><p class="en">Accustomed to bargains and overwhelmed with options, consumers must have a reason to buy now.</p><p class="ko">할인에 익숙해지고 선택지가 너무 많아진 소비자들은 지금 당장 구매해야 할 이유가 있어야 한다.</p></div>
+<div class="sent"><p class="en">In addition to the actual product they’re buying, consumers expect something more, an incentive that will give them an extra emotional charge.</p><p class="ko">자신이 실제 구매하는 제품에 더하여, 소비자들은 그들에게 추가적인 정서적 자극을 제공할 인센티브, 즉 더 많은 것을 기대한다.</p></div>
+<div class="sent"><p class="en">Customization, an event, multiple uses for the product, entertaining pop-up stores, or a great story (such as a special product heritage or theme) are more examples of plus-one incentives that result in purchases.</p><p class="ko">고객 맞춤화, 이벤트, 제품의 다양한 용도, 재미있는 팝업 스토어, 혹은 멋진 스토리(예를 들어 특별한 제품 전통이나 주제)는 구매를 야기하는 플러스 원 인센티브의 더 많은 예이다.</p></div>
+<div class="sent"><p class="en">“Do-good” products such as those that tout being environmentally conscious or supporting communities offer not just one but three plus-one purchasing incentives: a compelling and human story, a rationalization, and an emotional boost for the consumer who feels altruistic while spending.</p><p class="ko">환경에 특별한 관심이 있다거나 지역 사회를 지원한다고 크게 선전하는 제품과 같은 ‘착한’ 제품은 하나가 아닌 세 가지 플러스 원 구매 인센티브를 제공하는데, 설득력 있고 인간적인 스토리, 합리화, 그리고 소비를 하면서 소비자가 이타적이라고 느낄 때 얻는 정서적 고양이다.</p></div>
+<div class="sent"><p class="en">For example, consumers who purchase Tom’s Shoes or Walgreen’s flu shots are told that their purchase will result in a pair of shoes or a flu shot being donated to someone in need through each company’s one-to-one matching program.</p><p class="ko">예를 들어, Tom’s Shoes나 Walgreen의 독감 예방 주사를 구매하는 소비자는 자신의 구매가 각 회사의 일대일 매칭 프로그램을 통해 결과적으로 신발 한 켤레 또는 독감 예방 주사로 도움이 필요한 누군가에게 기부된다는 사실을 듣는다.</p></div>
+<div class="sent"><p class="en">Thus, in addition to their purchase, consumers also get to see themselves in a more positive light; they feel less wary about these businesses, which have been humanized through a compelling story of need; and they have the rationalization of giving rather than spending.</p><p class="ko">따라서, 구매에 더하여 소비자들은 또한 자신을 더 긍정적인 시각으로 바라보게 되고, 도움이 필요하다는 설득력 있는 스토리를 통해 인정미 있게 만들어진 이런 기업에 경계심을 덜 느끼며, 소비보다는 기부를 한다는 합리화를 한다.</p></div>
+  </div>
+  <p class="footnote">tout 크게 선전하다 · altruistic 이타적인 · wary 경계하는</p>
+  <div class="vocab"><div class="vocab-label">어휘</div><div class="vocab-grid"><div class="v-item"><span class="v-word">accustomed to</span><span class="v-mean">~에 익숙한</span></div><div class="v-item"><span class="v-word">in addition to</span><span class="v-mean">~에 더하여</span></div><div class="v-item"><span class="v-word">customization</span><span class="v-mean">고객 맞춤화</span></div><div class="v-item"><span class="v-word">environmentally conscious</span><span class="v-mean">환경에 특별한 관심이 있는</span></div><div class="v-item"><span class="v-word">rationalization</span><span class="v-mean">합리화</span></div><div class="v-item"><span class="v-word">flu shot</span><span class="v-mean">독감 예방 주사</span></div><div class="v-item"><span class="v-word">humanize</span><span class="v-mean">인정미 있게 하다</span></div><div class="v-item"><span class="v-word">overwhelmed with</span><span class="v-mean">~이 너무 많은</span></div><div class="v-item"><span class="v-word">incentive</span><span class="v-mean">인센티브, 유인</span></div><div class="v-item"><span class="v-word">compelling</span><span class="v-mean">설득력 있는</span></div><div class="v-item"><span class="v-word">boost</span><span class="v-mean">고양, (신장시키는) 힘</span></div><div class="v-item"><span class="v-word">in need</span><span class="v-mean">도움이 필요한</span></div></div></div>
+</section>
+
+<section class="passage" id="p22">
+  <header class="p-head">
+    <div class="badge s-t1"><span class="b-top">T1<i></i></span><span class="b-bot">19<i>번</i></span></div>
+    <div class="p-head-text">
+      <div class="p-eyebrow s-t1">Test 1</div>
+      <h2 class="p-title">이야기와 플롯</h2>
+      <div class="kw-row"><span class="kw">story</span><span class="kw">plot</span><span class="kw">cause and effect</span><span class="kw">succession</span></div>
+    </div>
+    <div class="p-index">22</div>
+  </header>
+  <div class="body">
+    <div class="sent"><p class="en">There’s a difference between a story and a plot.</p><p class="ko">이야기와 플롯 사이에는 차이가 있다.</p></div>
+<div class="sent"><p class="en">They may seem to be the same thing (a narrative account of some action with a beginning, middle, and end), but they aren’t.</p><p class="ko">그것들은 동일한 것(시작, 중간, 끝이 있는 어떤 행위에 대한 서사적 서술)처럼 보일 수도 있지만, 그것들은 같지 않다.</p></div>
+<div class="sent"><p class="en">A story, as opposed to a plot, is the straightforward account of everything that happens in the order that it happens.</p><p class="ko">이야기는 플롯과는 달리 순서대로 벌어진 일어난 모든 것을 단순하게 서술한 것이다.</p></div>
+<div class="sent"><p class="en">A plot is the way events are selected and arranged with an emphasis not only on what happened but on why it happened.</p><p class="ko">플롯은 무엇이 일어났는지뿐만 아니라 왜 그것이 일어났는지도 강조하며 사건들이 선택되고 배열되는 방식이다.</p></div>
+<div class="sent"><p class="en">In other words, plots involve cause and effect, not just one event following another.</p><p class="ko">다시 말해, 플롯은 단순히 한 사건이 다른 사건에 이어 일어나는 식이 아니라 인과 관계를 포함한다.</p></div>
+<div class="sent"><p class="en">The English novelist E. M. Forster illustrated the difference between story and plot by this example.</p><p class="ko">영국 소설가 E. M. Forster는 이 예로 이야기와 플롯의 차이를 설명했다.</p></div>
+<div class="sent"><p class="en">Here’s a story: The king died and then the queen died.</p><p class="ko">이야기는 이러하다. 왕이 죽고, 그다음에 왕비가 죽었다.</p></div>
+<div class="sent"><p class="en">This is a succession of events, simply organized temporally: this happened and then this happened.</p><p class="ko">이것은 사건들의 연속인데, 단순히 시간상으로 구성된 것으로, 이것이 일어났고 그다음 이것이 일어났다는 식이다.</p></div>
+<div class="sent"><p class="en">Here’s a plot: The king died and then the queen died of grief.</p><p class="ko">플롯은 이러하다. 왕이 죽고, 그다음 왕비가 슬픔 탓에 죽었다.</p></div>
+<div class="sent"><p class="en">Events are now connected by cause and effect: the death of the king led to the death of the queen from grief.</p><p class="ko">이제 사건들은 인과 관계로 연결되는데, 왕의 죽음이 왕비의 슬픔에 의한 죽음으로 이어졌다.</p></div>
+<div class="sent"><p class="en">For Forster, a story asks “And then?” (X happens and then Y happens).</p><p class="ko">Forster에게 있어 이야기는 “그러고 나서?”라고 묻는다(X가 일어나고 그다음 Y가 일어난다는 방식으로).</p></div>
+<div class="sent"><p class="en">A plot asks “Why?”</p><p class="ko">플롯은 “왜?”라고 묻는다.</p></div>
+  </div>
+  
+  <div class="vocab"><div class="vocab-label">어휘</div><div class="vocab-grid"><div class="v-item"><span class="v-word">narrative</span><span class="v-mean">서사적인</span></div><div class="v-item"><span class="v-word">as opposed to</span><span class="v-mean">~과는 달리</span></div><div class="v-item"><span class="v-word">arrange</span><span class="v-mean">배열하다</span></div><div class="v-item"><span class="v-word">novelist</span><span class="v-mean">소설가</span></div><div class="v-item"><span class="v-word">succession</span><span class="v-mean">연속</span></div><div class="v-item"><span class="v-word">temporally</span><span class="v-mean">시간상으로</span></div><div class="v-item"><span class="v-word">connect</span><span class="v-mean">연결하다</span></div><div class="v-item"><span class="v-word">account</span><span class="v-mean">서술, 설명</span></div><div class="v-item"><span class="v-word">straightforward</span><span class="v-mean">단순한, 간단한</span></div><div class="v-item"><span class="v-word">emphasis</span><span class="v-mean">강조</span></div><div class="v-item"><span class="v-word">illustrate</span><span class="v-mean">설명하다</span></div><div class="v-item"><span class="v-word">organize</span><span class="v-mean">구성하다, 조직하다</span></div><div class="v-item"><span class="v-word">grief</span><span class="v-mean">슬픔</span></div></div></div>
+</section>
+
+<section class="passage" id="p23">
+  <header class="p-head">
+    <div class="badge s-t1"><span class="b-top">T1<i></i></span><span class="b-bot">23<i>번</i></span></div>
+    <div class="p-head-text">
+      <div class="p-eyebrow s-t1">Test 1</div>
+      <h2 class="p-title">동물의 과시 행동</h2>
+      <div class="kw-row"><span class="kw">nonaggressive communicative displays</span><span class="kw">evolutionarily</span><span class="kw">stable</span><span class="kw">honest indicator</span></div>
+    </div>
+    <div class="p-index">23</div>
+  </header>
+  <div class="body">
+    <div class="sent"><p class="en">Animals often compete: over food, a mate, a territory, or some other resource.</p><p class="ko">동물은 먹이, 짝, 영역 또는 기타 다른 자원을 놓고 자주 경쟁한다.</p></div>
+<div class="sent"><p class="en">But rather than jump immediately to physical fighting, individuals typically engage in nonaggressive communicative displays, like the roaring of red deer, the “jousting” displays of stalk-eyed flies, the croaking of European toads, or the loud “wahoo” calls of male baboons.</p><p class="ko">하지만 즉시 물리적 싸움으로 돌입하기보다는, 개체들은 붉은사슴의 포효, 자루눈파리의 ‘결투’ 과시 행동, 유럽두꺼비의 개굴개굴 울음소리, 또는 수컷 개코원숭이의 큰 ‘와후’라는 울음소리 같은 일반적으로 공격적이지 않은 의사소통 표현을 한다.</p></div>
+<div class="sent"><p class="en">Ethologists now have a good understanding of how these displays have evolved — that is, why they are evolutionarily stable.</p><p class="ko">동물행동학자들은 이제 이러한 과시 행동이 진화되어 온 방식, 다시 말해 그것이 진화적으로 안정적인 이유를 잘 이해하고 있다.</p></div>
+<div class="sent"><p class="en">In red deer, for example, roaring is energetically costly, so only males in good physical condition can roar repeatedly, for long durations.</p><p class="ko">예를 들어 붉은사슴의 경우, 포효는 에너지 소모가 많기 때문에 신체 상태가 좋은 수컷만 오랫동안 반복적으로 포효할 수 있다.</p></div>
+<div class="sent"><p class="en">Moreover, the acoustic features of a male’s roar are constrained by his body size, so only large males can produce deep-pitched roars.</p><p class="ko">또한, 수컷 포효의 음향적 특징은 수컷의 몸 크기에 의해 제약을 받기 때문에 큰 수컷만이 깊은 음조의 포효를 낼 수 있다.</p></div>
+<div class="sent"><p class="en">And larger males are more successful fighters.</p><p class="ko">그리고 더 큰 수컷이 더 성공적인 싸움꾼이다.</p></div>
+<div class="sent"><p class="en">As a consequence, a male’s roaring cannot be faked — because small males and males in poor condition cannot produce low-pitched roars at a high rate — and roaring serves as an honest indicator of size, condition, and competitive ability.</p><p class="ko">결과적으로, 수컷의 포효는 조작할 수 없는데, 작은 수컷과 몸 상태가 좋지 않은 수컷은 낮은 음조의 포효를 높은 빈도로 낼 수 없기 때문이며, 포효는 크기, 상태, 경쟁 능력의 정직한 지표 역할을 한다.</p></div>
+  </div>
+  <p class="footnote">joust (말을 타고 창을 든 채) 결투하다 · croak 개굴개굴 울다 · ethologist 동물행동학자</p>
+  <div class="vocab"><div class="vocab-label">어휘</div><div class="vocab-grid"><div class="v-item"><span class="v-word">mate</span><span class="v-mean">짝</span></div><div class="v-item"><span class="v-word">resource</span><span class="v-mean">자원</span></div><div class="v-item"><span class="v-word">nonaggressive</span><span class="v-mean">공격적이지 않은</span></div><div class="v-item"><span class="v-word">stalk-eyed fly</span><span class="v-mean">자루눈파리</span></div><div class="v-item"><span class="v-word">baboon</span><span class="v-mean">개코원숭이</span></div><div class="v-item"><span class="v-word">stable</span><span class="v-mean">안정적인</span></div><div class="v-item"><span class="v-word">acoustic</span><span class="v-mean">음향의</span></div><div class="v-item"><span class="v-word">fake</span><span class="v-mean">조작하다</span></div><div class="v-item"><span class="v-word">territory</span><span class="v-mean">영역</span></div><div class="v-item"><span class="v-word">roaring</span><span class="v-mean">포효</span></div><div class="v-item"><span class="v-word">toad</span><span class="v-mean">두꺼비</span></div><div class="v-item"><span class="v-word">evolve</span><span class="v-mean">진화하다</span></div><div class="v-item"><span class="v-word">duration</span><span class="v-mean">기간</span></div><div class="v-item"><span class="v-word">constrain</span><span class="v-mean">제약하다</span></div><div class="v-item"><span class="v-word">indicator</span><span class="v-mean">지표</span></div></div></div>
+</section>
+
+<section class="passage" id="p24">
+  <header class="p-head">
+    <div class="badge s-t2"><span class="b-top">T2<i></i></span><span class="b-bot">5<i>번</i></span></div>
+    <div class="p-head-text">
+      <div class="p-eyebrow s-t2">Test 2</div>
+      <h2 class="p-title">패션의 물질성과 그 문화적 의미</h2>
+      <div class="kw-row"><span class="kw">fashion</span><span class="kw">materiality</span><span class="kw">performance</span><span class="kw">cultures</span><span class="kw">traditions</span><span class="kw">economic change</span></div>
+    </div>
+    <div class="p-index">24</div>
+  </header>
+  <div class="body">
+    <div class="sent"><p class="en">When thinking of fashion as clothing and accessories, it is hard not to see it as an item, an object we purchase and use, and an object that, inevitably, is made of something — for one cannot think of fashion items without thinking of their materiality.</p><p class="ko">패션을 의복과 장신구라고 생각할 때, 그것을 물건, 즉 우리가 구매하고 사용하는 물건, 그리고 반드시 무언가로 만들어진 물건으로 보지 않기는 어려운데, 그 이유는 패션 물품의 물질성을 생각하지 않고 패션 물품을 생각할 수 없기 때문이다.</p></div>
+<div class="sent"><p class="en">Nevertheless, such materiality is inconceivable if not as a performance.</p><p class="ko">그렇지만, 그러한 물질성은 어떤 행위로서가 아니면 생각조차 할 수 없다.</p></div>
+<div class="sent"><p class="en">Fashion is fabric, sartorial design, and the set of inventions and innovations that punctuate its history — none of these are static.</p><p class="ko">패션은 직물이고, 의류 디자인이며, 그것의 역사에 간간이 끼어드는 일련의 발명과 혁신인데, 이들 중 어느 것도 정적이지 않다.</p></div>
+<div class="sent"><p class="en">The study of fabrics and pattern designs runs parallel to and complements the very study of our cultures and traditions.</p><p class="ko">직물과 패턴 디자인에 대한 연구는 우리 문화와 전통에 대한 바로 그 연구와 나란히 진행되며 보완한다.</p></div>
+<div class="sent"><p class="en">It is a matter, somewhat poetically, of dressing history, of giving it colors and design.</p><p class="ko">그것은 다소 시적으로 말해, 그 역사에 옷을 입히는 문제이며, 그 역사에 색과 디자인을 부여하는 문제이다.</p></div>
+<div class="sent"><p class="en">The fabrics in which fashion items are made populate our cultural heritage: they remind us of traditions and rituals.</p><p class="ko">패션 물품이 만들어지는 직물은 우리 문화유산을 차지하며, 우리에게 전통과 의식을 상기시킨다.</p></div>
+<div class="sent"><p class="en">They are even at times signs of economic change — nylon after the Second World War, sustainable fabrics nowadays.</p><p class="ko">그것은 때로는 경제적 변화의 신호이기도 한데, 제2차 세계 대전 이후의 나일론, 오늘날 지속 가능한 직물이 그러하다.</p></div>
+<div class="sent"><p class="en">In many ways, the study of the material counterpart of fashion becomes a study of collective identity, of global trends, of the growth and evolution of societies — from the past to the present to the future.</p><p class="ko">여러 면에서, 패션의 물질적 측면에 대한 연구는 과거에서 현재, 미래로 이어지는 집단 정체성, 세계적 경향, 사회의 성장과 진화에 대한 연구가 된다.</p></div>
+  </div>
+  <p class="footnote">sartorial 의류의 · static 정적인</p>
+  <div class="vocab"><div class="vocab-label">어휘</div><div class="vocab-grid"><div class="v-item"><span class="v-word">inevitably</span><span class="v-mean">반드시</span></div><div class="v-item"><span class="v-word">inconceivable</span><span class="v-mean">생각조차 할 수 없는</span></div><div class="v-item"><span class="v-word">fabric</span><span class="v-mean">직물, 천</span></div><div class="v-item"><span class="v-word">parallel</span><span class="v-mean">나란히, 평행하여</span></div><div class="v-item"><span class="v-word">poetically</span><span class="v-mean">시적으로</span></div><div class="v-item"><span class="v-word">cultural heritage</span><span class="v-mean">문화유산</span></div><div class="v-item"><span class="v-word">sustainable</span><span class="v-mean">지속 가능한</span></div><div class="v-item"><span class="v-word">collective</span><span class="v-mean">집단의</span></div><div class="v-item"><span class="v-word">materiality</span><span class="v-mean">물질성</span></div><div class="v-item"><span class="v-word">performance</span><span class="v-mean">행위, 수행, 실행</span></div><div class="v-item"><span class="v-word">punctuate</span><span class="v-mean">간간이 끼어들다</span></div><div class="v-item"><span class="v-word">complement</span><span class="v-mean">보완하다</span></div><div class="v-item"><span class="v-word">populate</span><span class="v-mean">차지하다</span></div><div class="v-item"><span class="v-word">counterpart</span><span class="v-mean">(쌍을 이루는) 한 측</span></div></div></div>
+</section>
+
+<section class="passage" id="p25">
+  <header class="p-head">
+    <div class="badge s-t2"><span class="b-top">T2<i></i></span><span class="b-bot">6<i>번</i></span></div>
+    <div class="p-head-text">
+      <div class="p-eyebrow s-t2">Test 2</div>
+      <h2 class="p-title">소셜 미디어가 Z세대의 사회성 발달에 미치는 영향</h2>
+      <div class="kw-row"><span class="kw">Gen Z</span><span class="kw">portal</span><span class="kw">online shaming</span><span class="kw">social behaviors</span><span class="kw">development</span></div>
+    </div>
+    <div class="p-index">25</div>
+  </header>
+  <div class="body">
+    <div class="sent"><p class="en">Gen Z became the first generation in history to go through puberty with a portal in their pockets that called them away from the people nearby and into an alternative universe that was exciting, addictive, unstable, and unsuitable for children and adolescents.</p><p class="ko">Z세대는 역사상 자신을 주변 사람들로부터 불러내어 자극적이고 중독적이고 불안정하며 어린이와 청소년에게 적합하지 않은 다른(새로운) 세계로 불러들이는 포털을 자신의 주머니에 지니고 사춘기를 겪는 최초의 세대가 되었다.</p></div>
+<div class="sent"><p class="en">Succeeding socially in that universe required them to devote a large part of their consciousness — perpetually — to managing what became their online brand.</p><p class="ko">그 세계에서 사회적으로 성공하는 것은 그들에게 끊임없이 자신들의 온라인 브랜드가 된 것을 관리하는 데 의식의 많은 부분을 바칠 것을 요구했다.</p></div>
+<div class="sent"><p class="en">This was now necessary to gain acceptance from peers, which is the oxygen of adolescence, and to avoid online shaming, which is the nightmare of adolescence.</p><p class="ko">이것은 청소년기의 산소인 또래로부터의 인정을 얻기 위해, 그리고 청소년기의 악몽인 온라인 셰이밍을 피하기 위해 이제 필요했다.</p></div>
+<div class="sent"><p class="en">Gen Z teens got sucked into spending many hours of each day scrolling through the shiny happy posts of friends, acquaintances, and distant influencers.</p><p class="ko">Z세대 청소년들은 친구, 지인, 멀리 있는 인플루언서의 반짝이는 행복한 게시물을 스크롤하는 데 하루 중 많은 시간을 쓰도록 휩쓸리게 되었다.</p></div>
+<div class="sent"><p class="en">They watched increasing quantities of user-generated videos and streamed entertainment, offered to them by autoplay and algorithms that were designed to keep them online as long as possible.</p><p class="ko">그들은 자신들을 가능한 한 오래 온라인상에 있게 하도록 설계된 자동 재생 및 알고리즘에 의해 제공되는, 점점 더 많은 양의 사용자 생성 동영상과 실시간으로 전송되는 오락물을 시청했다.</p></div>
+<div class="sent"><p class="en">They spent far less time playing with, talking to, touching, or even making eye contact with their friends and families, thereby reducing their participation in embodied social behaviors that are essential for successful human development.</p><p class="ko">그들은 친구 및 가족과 놀고, 말을 건네고, 접촉하고, 혹은 눈을 마주치는 데까지도 훨씬 시간을 덜 써서, 그로 인해 성공적인 인간 발달에 필수적인 구체화된 사회적 행동에 대한 자신들의 참여를 감소시켰다.</p></div>
+  </div>
+  <p class="footnote">perpetually 끊임없이 · acquaintance 지인, 아는 사람</p>
+  <div class="vocab"><div class="vocab-label">어휘</div><div class="vocab-grid"><div class="v-item"><span class="v-word">go through</span><span class="v-mean">~을 겪다</span></div><div class="v-item"><span class="v-word">alternative</span><span class="v-mean">다른, 대안의</span></div><div class="v-item"><span class="v-word">devote ~ to ...</span><span class="v-mean">~을 …에 바치다</span></div><div class="v-item"><span class="v-word">nightmare</span><span class="v-mean">악몽</span></div><div class="v-item"><span class="v-word">streamed</span><span class="v-mean">실시간으로 전송되는</span></div><div class="v-item"><span class="v-word">puberty</span><span class="v-mean">사춘기</span></div><div class="v-item"><span class="v-word">addictive</span><span class="v-mean">중독적인, 중독성 있는</span></div><div class="v-item"><span class="v-word">acceptance</span><span class="v-mean">인정</span></div><div class="v-item"><span class="v-word">get sucked into</span><span class="v-mean">~에 휩쓸리다</span></div><div class="v-item"><span class="v-word">embodied</span><span class="v-mean">구체화된</span></div></div></div>
+</section>
+
+<section class="passage" id="p26">
+  <header class="p-head">
+    <div class="badge s-t2"><span class="b-top">T2<i></i></span><span class="b-bot">7<i>번</i></span></div>
+    <div class="p-head-text">
+      <div class="p-eyebrow s-t2">Test 2</div>
+      <h2 class="p-title">과학의 필수 요소인 이성과 실험</h2>
+      <div class="kw-row"><span class="kw">Bacon</span><span class="kw">reason</span><span class="kw">experiment</span><span class="kw">blend</span><span class="kw">science</span></div>
+    </div>
+    <div class="p-index">26</div>
+  </header>
+  <div class="body">
+    <div class="sent"><p class="en">The philosopher and statesman Francis Bacon couched the efforts of his peers to understand the world, whether it is the workings of an organ or movements of the heavens, in terms of the spiders and the ants, where the former use reason and the latter rely on experiment.</p><p class="ko">철학자이자 정치인이었던 Francis Bacon은 세계를 이해하려는 동료들의 노력을, 그것이 신체 장기의 기능 원리든 하늘의 움직임이든 간에, 거미와 개미라는 관점에서 설명했는데, 즉 전자는 이성을 사용하고 후자는 실험에 의존한다는 관점에서였다.</p></div>
+<div class="sent"><p class="en">Importantly, Bacon realised that a blend of both skills — as performed by the bees — was necessary for what today we call science: like these busy little insects, worker scientists harvest data from experiments so that their minds can transform them into fruitful information.</p><p class="ko">중요한 것은, Bacon은 벌들이 하는 것처럼 두 기술의 결합이 오늘날 우리가 과학이라고 부르는 것에 필수적임을 깨달았는데, 즉 이 바쁜 작은 곤충들처럼, 일하는 과학자들은 실험으로부터 자료를 수집하여 자신의 사고력이 그것을 유익한 정보로 변환할 수 있도록 한다는 것이다.</p></div>
+<div class="sent"><p class="en">In his evocative writing, one can see an outline of how science still works: reason guides experiment, which paves the way for new reasoning and then new experiments.</p><p class="ko">그의 인상적인 글에서, 우리는 과학이 여전히 어떻게 작동하는지에 관한 개요를 볼 수 있는데, 이성은 실험을 이끌고, 이는 새로운 이성과 그 다음 새로운 실험으로의 발판을 마련한다.</p></div>
+<div class="sent"><p class="en">With his metaphor of the bee, Bacon had rejected the approaches of the ant, which depended on radical empiricism (data without reason), and of the spider, which relied on rationalism (reason without data), in his quest for knowledge.</p><p class="ko">자신의 벌의 비유를 통해, Bacon은 지식에 대한 탐구 과정에 있어 극단적인 경험주의(이성 없는 자료)에 의존하는 개미의 방식과 합리주의(자료 없는 이성)에 의지하는 거미의 방식을 거부했다.</p></div>
+  </div>
+  <p class="footnote">couch 설명하다 · evocative 인상적인 · empiricism 경험[실증]주의</p>
+  <div class="vocab"><div class="vocab-label">어휘</div><div class="vocab-grid"><div class="v-item"><span class="v-word">philosopher</span><span class="v-mean">철학자</span></div><div class="v-item"><span class="v-word">blend</span><span class="v-mean">결합, 혼합</span></div><div class="v-item"><span class="v-word">metaphor</span><span class="v-mean">비유</span></div><div class="v-item"><span class="v-word">rationalism</span><span class="v-mean">합리주의</span></div><div class="v-item"><span class="v-word">statesman</span><span class="v-mean">(경험 많고 존경받는) 정치인</span></div><div class="v-item"><span class="v-word">fruitful</span><span class="v-mean">유익한</span></div><div class="v-item"><span class="v-word">radical</span><span class="v-mean">극단적인</span></div><div class="v-item"><span class="v-word">quest</span><span class="v-mean">탐구 (과정)</span></div></div></div>
+</section>
+
+<section class="passage" id="p27">
+  <header class="p-head">
+    <div class="badge s-t2"><span class="b-top">T2<i></i></span><span class="b-bot">13<i>번</i></span></div>
+    <div class="p-head-text">
+      <div class="p-eyebrow s-t2">Test 2</div>
+      <h2 class="p-title">인터넷으로 인한 진실의 상대화</h2>
+      <div class="kw-row"><span class="kw">truth</span><span class="kw">relative</span><span class="kw">flattened</span><span class="kw">validity</span><span class="kw">misinformed</span></div>
+    </div>
+    <div class="p-index">27</div>
+  </header>
+  <div class="body">
+    <div class="sent"><p class="en">In many ways, the Internet has accelerated people’s notion that the truth is relative.</p><p class="ko">여러 가지 면에서, 인터넷은 진실이 상대적이라는 사람들의 생각을 가속했다.</p></div>
+<div class="sent"><p class="en">As Anna Kata argues, the Internet has facilitated a postmodern paradigm of truth in which expert consensus is delegitimized and personal values and experiences are treated the same as scientific evidence.</p><p class="ko">Anna Kata가 주장하는 것처럼, 인터넷은 전문가적 합의의 위신이 실추되고 개인의 가치와 경험이 과학적 증거와 동등하게 여겨지는 진실의 탈근대적 패러다임을 촉진했다.</p></div>
+<div class="sent"><p class="en">Within this new paradigm, Kata notes, everyone is considered an expert and truth is “flattened,” as each perspective and view of the facts is represented as legitimate, with evidence from legitimate experts considered one of multiple opinions.</p><p class="ko">이 새로운 패러다임 안에서, Kata는 지적하기를, 정당한 전문가로부터의 증거가 여러 의견 중 하나로 간주되면서 사실에 대한 각각의 관점과 견해가 타당한 것으로 여겨지기 때문에, 모든 사람이 전문가로 간주되고 진실은 ‘평탄해진다’고 한다.</p></div>
+<div class="sent"><p class="en">The changing nature of what is considered true is problematic in terms of misperceptions, as people are increasingly exposed to online discussions and debates about what is true.</p><p class="ko">진실로 간주되는 것의 변화하는 성격은 사람들이 무엇이 진실인가에 대한 온라인 토론과 논쟁에 점점 더 많이 노출됨에 따라 잘못된 인식의 측면에서 문제가 있다.</p></div>
+<div class="sent"><p class="en">If extremely inaccurate evidence, personal experiences, or the words of charlatans are presented and considered alongside evidence from scientific consensus without consideration of validity based on evidence, it becomes more difficult for people to determine which information is legitimate and true.</p><p class="ko">만약 매우 부정확한 증거, 개인적인 경험, 또는 사기꾼의 발언이 증거에 기반한 타당성을 고려하지 않은 채 과학적 합의에서 나온 증거와 나란히 제시되고 고려된다면, 사람들은 어떤 정보가 타당하고 진실인지 판단하기가 더 어려워진다.</p></div>
+<div class="sent"><p class="en">Furthermore, online postmodern discourses often shift the standards of evidence to suit participants’ arguments, making it more likely that people will become confused about the facts and ultimately misinformed.</p><p class="ko">또한, 온라인상의 탈근대적인 담론에서는 흔히 증거의 기준을 참가자들의 주장에 맞추기 위해 변화시켜서, 사람들이 사실에 대해 혼란스러워하고 결국 잘못된 정보를 받아들이게 될 가능성을 더 크게 만든다.</p></div>
+  </div>
+  <p class="footnote">delegitimize 위신을 실추시키다 · charlatan 사기꾼, 돌팔이</p>
+  <div class="vocab"><div class="vocab-label">어휘</div><div class="vocab-grid"><div class="v-item"><span class="v-word">accelerate</span><span class="v-mean">가속하다</span></div><div class="v-item"><span class="v-word">facilitate</span><span class="v-mean">촉진하다</span></div><div class="v-item"><span class="v-word">perspective</span><span class="v-mean">관점</span></div><div class="v-item"><span class="v-word">inaccurate</span><span class="v-mean">부정확한</span></div><div class="v-item"><span class="v-word">discourse</span><span class="v-mean">담론, 담화</span></div><div class="v-item"><span class="v-word">misinformed</span><span class="v-mean">잘못된 정보를 받고 있는</span></div><div class="v-item"><span class="v-word">notion</span><span class="v-mean">생각, 개념</span></div><div class="v-item"><span class="v-word">paradigm</span><span class="v-mean">패러다임, 인식 틀</span></div><div class="v-item"><span class="v-word">legitimate</span><span class="v-mean">타당한, 정당한</span></div><div class="v-item"><span class="v-word">consideration</span><span class="v-mean">고려</span></div><div class="v-item"><span class="v-word">relative</span><span class="v-mean">상대적인</span></div><div class="v-item"><span class="v-word">consensus</span><span class="v-mean">합의</span></div><div class="v-item"><span class="v-word">misperception</span><span class="v-mean">잘못된 인식</span></div><div class="v-item"><span class="v-word">validity</span><span class="v-mean">타당성</span></div><div class="v-item"><span class="v-word">ultimately</span><span class="v-mean">결국</span></div></div></div>
+</section>
+
+<section class="passage" id="p28">
+  <header class="p-head">
+    <div class="badge s-t2"><span class="b-top">T2<i></i></span><span class="b-bot">14<i>번</i></span></div>
+    <div class="p-head-text">
+      <div class="p-eyebrow s-t2">Test 2</div>
+      <h2 class="p-title">Hawthorne 효과</h2>
+      <div class="kw-row"><span class="kw">subjects’ behavior</span><span class="kw">worker productivity</span><span class="kw">lighting</span><span class="kw">Hawthorne effect</span></div>
+    </div>
+    <div class="p-index">28</div>
+  </header>
+  <div class="body">
+    <div class="sent"><p class="en">Researchers need to be aware that subjects’ behavior may change simply because they are getting special attention, as one classic experiment revealed.</p><p class="ko">연구자들은 한 고전적인 실험이 밝혀낸 것처럼, 피험자들의 행동이 단지 그들이 특별한 관심을 받고 있다는 이유만으로 바뀔 수도 있다는 것을 인식할 필요가 있다.</p></div>
+<div class="sent"><p class="en">In the late 1930s, the Western Electric Company hired researchers to investigate worker productivity in its Hawthorne factory near Chicago.</p><p class="ko">1930년대 후반, Western 전기 회사는 시카고 근처에 있는 자사의 Hawthorne 공장의 작업자 생산성을 조사하기 위해 연구자들을 고용했다.</p></div>
+<div class="sent"><p class="en">One experiment tested the hypothesis that increasing the available lighting would raise worker output.</p><p class="ko">한 실험은 사용 가능한 조명을 늘리면 작업자의 생산량이 높아질 것이라는 가설을 테스트했다.</p></div>
+<div class="sent"><p class="en">First, researchers measured worker productivity or output (the dependent variable).</p><p class="ko">먼저, 연구자들은 작업자의 생산성 또는 생산량(종속 변수)을 측정했다.</p></div>
+<div class="sent"><p class="en">Then they increased the lighting (the independent variable) and measured output a second time.</p><p class="ko">그런 다음 그들은 조명(독립 변수)을 높이고 생산량을 다시 측정했다.</p></div>
+<div class="sent"><p class="en">Productivity had gone up, a result that supported the hypothesis.</p><p class="ko">생산성이 올랐는데, 가설을 뒷받침하는 결과였다.</p></div>
+<div class="sent"><p class="en">But when the research team later turned the lighting back down, productivity increased again.</p><p class="ko">그러나 연구팀이 나중에 조명을 다시 낮추었는데도, 생산성은 또다시 증가했다.</p></div>
+<div class="sent"><p class="en">What was going on?</p><p class="ko">어떤 일이 진행되고 있었을까?</p></div>
+<div class="sent"><p class="en">In time, the researchers realized that the employees were working harder (even if they could not see as well) simply because people were focusing on them and measuring their output.</p><p class="ko">이윽고, 연구자들은 직원들이 (비록 조명을 낮췄을 때와 마찬가지로 잘 볼 수 없더라도) 그저 사람들이 자신들을 주목하고 자신들의 생산량을 측정하고 있었기 때문에 더 열심히 일하고 있다는 사실을 깨달았다.</p></div>
+<div class="sent"><p class="en">From this research, social scientists coined the term Hawthorne effect to refer to a change in a subject’s behavior caused simply by the awareness of being studied.</p><p class="ko">이 연구를 통해, 사회 과학자들은 단지 연구되고 있다는 인식으로 야기된 피험자의 행동 변화를 일컫기 위해 ‘Hawthorne 효과’라는 용어를 만들었다.</p></div>
+  </div>
+  
+  <div class="vocab"><div class="vocab-label">어휘</div><div class="vocab-grid"><div class="v-item"><span class="v-word">subject</span><span class="v-mean">피험자, 연구 대상</span></div><div class="v-item"><span class="v-word">reveal</span><span class="v-mean">밝히다, 드러내다</span></div><div class="v-item"><span class="v-word">investigate</span><span class="v-mean">조사하다</span></div><div class="v-item"><span class="v-word">hypothesis</span><span class="v-mean">가설, 가정</span></div><div class="v-item"><span class="v-word">output</span><span class="v-mean">생산량, 산출량</span></div><div class="v-item"><span class="v-word">variable</span><span class="v-mean">변수</span></div><div class="v-item"><span class="v-word">behavior</span><span class="v-mean">행동</span></div><div class="v-item"><span class="v-word">hire</span><span class="v-mean">고용하다</span></div><div class="v-item"><span class="v-word">productivity</span><span class="v-mean">생산성</span></div><div class="v-item"><span class="v-word">lighting</span><span class="v-mean">조명</span></div><div class="v-item"><span class="v-word">measure</span><span class="v-mean">측정하다, 재다</span></div><div class="v-item"><span class="v-word">coin</span><span class="v-mean">(새로운 낱말·어구를) 만들다</span></div><div class="v-item"><span class="v-word">refer to</span><span class="v-mean">~을 일컫다</span></div></div></div>
+</section>
+
+<section class="passage" id="p29">
+  <header class="p-head">
+    <div class="badge s-t2"><span class="b-top">T2<i></i></span><span class="b-bot">17<i>번</i></span></div>
+    <div class="p-head-text">
+      <div class="p-eyebrow s-t2">Test 2</div>
+      <h2 class="p-title">선택적 진화 원리와 그것의 경제적 유사성</h2>
+      <div class="kw-row"><span class="kw">evolution</span><span class="kw">selection</span><span class="kw">properties</span><span class="kw">survive</span><span class="kw">mutation</span><span class="kw">economy</span><span class="kw">share</span></div>
+    </div>
+    <div class="p-index">29</div>
+  </header>
+  <div class="body">
+    <div class="sent"><p class="en">For evolution to work, selection needs to be — as the term suggests — selective.</p><p class="ko">진화가 작동하려면, 선택은 그 용어가 말하듯이 선택적이어야 한다.</p></div>
+<div class="sent"><p class="en">This means that selection needs to be based on an individual life form’s properties and not on a whole population of life forms.</p><p class="ko">이것은 선택이 생명체 전체 집단이 아니라 개별 생명체의 특성에 기반해야 한다는 것을 의미한다.</p></div>
+<div class="sent"><p class="en">It is not enough that a change improves the ability for a life form to survive.</p><p class="ko">어떤 변화가 한 생명체의 생존 능력을 향상시키는 것만으로는 충분하지 않다.</p></div>
+<div class="sent"><p class="en">It needs to improve the life form’s likelihood of survival relative to other life forms.</p><p class="ko">그것은 다른 생명체와 비교해서 그 생명체의 생존 가능성을 높여야 한다.</p></div>
+<div class="sent"><p class="en">For example, if a life form has a mutation that produces chemicals that speed up the process of procreation but distributes these chemicals among all other life forms, every life form nearby profits, no matter whether they had the beneficial mutation or not.</p><p class="ko">예를 들어, 어떤 생명체에 생식 과정을 가속하는 화학 물질을 만드는 돌연변이가 있는데 이 화학 물질을 다른 모든 생명체에게 퍼뜨린다면, 그 유익한 돌연변이를 가졌든 아니든 주변의 모든 생명체가 득을 본다.</p></div>
+<div class="sent"><p class="en">This is similar to the situation in an economy.</p><p class="ko">이것은 경제에서의 상황과 유사하다.</p></div>
+<div class="sent"><p class="en">Money, status, or reputation is given preferably to those people and companies that have methods more adapted to the environment (the market).</p><p class="ko">돈, 지위, 혹은 평판은 환경(시장)에 더 잘 적응된 방식을 가진 개인과 기업에 우선적으로 주어진다.</p></div>
+<div class="sent"><p class="en">A well-run restaurant with better service will attract more customers than a poorly run restaurant.</p><p class="ko">더 좋은 서비스로 잘 운영되는 식당은 운영이 부실한 식당보다 더 많은 손님을 끌어들일 것이다.</p></div>
+<div class="sent"><p class="en">If, at the end of the day, the better restaurant had to share its earnings with all other restaurants, it might have a harder time “evolving” and expanding its business.</p><p class="ko">결국, 더 나은 식당이 수익을 다른 모든 식당과 나누어야 한다면, 그 식당은 사업을 ‘진화’해서 확장하는 데 더 어려움을 겪을 수도 있다.</p></div>
+  </div>
+  <p class="footnote">mutation 돌연변이 · procreation 생식</p>
+  <div class="vocab"><div class="vocab-label">어휘</div><div class="vocab-grid"><div class="v-item"><span class="v-word">property</span><span class="v-mean">특성</span></div><div class="v-item"><span class="v-word">chemical</span><span class="v-mean">화학 물질</span></div><div class="v-item"><span class="v-word">profit</span><span class="v-mean">득을 보다</span></div><div class="v-item"><span class="v-word">reputation</span><span class="v-mean">평판</span></div><div class="v-item"><span class="v-word">at the end of the day</span><span class="v-mean">결국</span></div><div class="v-item"><span class="v-word">relative to</span><span class="v-mean">~과 비교해서</span></div><div class="v-item"><span class="v-word">distribute</span><span class="v-mean">퍼뜨리다, 뿌리다</span></div><div class="v-item"><span class="v-word">beneficial</span><span class="v-mean">유익한</span></div><div class="v-item"><span class="v-word">adapt</span><span class="v-mean">적응시키다</span></div><div class="v-item"><span class="v-word">expand</span><span class="v-mean">확장하다</span></div></div></div>
+</section>
+
+<section class="passage" id="p30">
+  <header class="p-head">
+    <div class="badge s-t2"><span class="b-top">T2<i></i></span><span class="b-bot">18<i>번</i></span></div>
+    <div class="p-head-text">
+      <div class="p-eyebrow s-t2">Test 2</div>
+      <h2 class="p-title">패션 소매업체의 반품 관리 혁신</h2>
+      <div class="kw-row"><span class="kw">fashion retailers</span><span class="kw">returns</span><span class="kw">reverse logistics strategies</span></div>
+    </div>
+    <div class="p-index">30</div>
+  </header>
+  <div class="body">
+    <div class="sent"><p class="en">Fashion retailers are becoming more innovative in addressing the increasing returns issue, including the implementation of reverse logistics strategies, by which returns are channelled through the most cost-effective route.</p><p class="ko">패션 소매업체들은 반품이 가장 비용 효율적인 경로를 통해 보내지게 하는 역물류 관리 전략의 시행을 포함하여, 반품 증가 문제를 다루는 데 점점 더 혁신적으로 변하고 있다.</p></div>
+<div class="sent"><p class="en">One example of this is the introduction of dedicated in-store areas, supported by advanced AI technology, for both online and offline returns and the collection of online orders.</p><p class="ko">이것의 한 가지 예는 온라인과 오프라인 반품 및 온라인 주문 수령 둘 다를 위해 첨단 AI 기술이 지원하는 매장 내 전용 공간을 도입한 것이다.</p></div>
+<div class="sent"><p class="en">An advantage of this is that online customers, going into a store to process a free return, may be tempted to make additional purchases while there.</p><p class="ko">이것의 한 가지 장점은 무료 반품을 처리하러 매장을 방문한 온라인 고객이 매장에 머무는 동안 추가로 구매를 하고 싶어질 수도 있다는 점이다.</p></div>
+<div class="sent"><p class="en">Improved technology is also being used to allow online customers to virtually try on products to check fit and suitability prior to purchase.</p><p class="ko">향상된 기술은 또한 온라인 고객이 구매하기 전에 제품을 가상으로 착용해 보고 맞음새와 적합성을 확인할 수 있도록 하는 데 사용되고 있다.</p></div>
+<div class="sent"><p class="en">Omni-channel initiatives, such as these, should improve both operating profit margins and customer satisfaction, reducing the financial risk posed by the increasing rate of returns.</p><p class="ko">이와 같은 옴니채널 추진 방안들은 반품률 증가로 인한 재정적 위험을 줄이면서, 영업이익률과 고객 만족도를 모두 향상시킬 것으로 보인다.</p></div>
+  </div>
+  <p class="footnote">retailer 소매업체 · logistics 물류 관리</p>
+  <div class="vocab"><div class="vocab-label">어휘</div><div class="vocab-grid"><div class="v-item"><span class="v-word">innovative</span><span class="v-mean">혁신적인</span></div><div class="v-item"><span class="v-word">implementation</span><span class="v-mean">시행, 이행</span></div><div class="v-item"><span class="v-word">channel</span><span class="v-mean">보내다, 전하다</span></div><div class="v-item"><span class="v-word">in-store</span><span class="v-mean">매장 내의</span></div><div class="v-item"><span class="v-word">suitability</span><span class="v-mean">적합성</span></div><div class="v-item"><span class="v-word">initiative</span><span class="v-mean">추진 방안[실행 계획], 전략</span></div><div class="v-item"><span class="v-word">address</span><span class="v-mean">(어려운 문제 등을) 다루다</span></div><div class="v-item"><span class="v-word">strategy</span><span class="v-mean">전략</span></div><div class="v-item"><span class="v-word">dedicated</span><span class="v-mean">전용의</span></div><div class="v-item"><span class="v-word">virtually</span><span class="v-mean">가상으로</span></div><div class="v-item"><span class="v-word">prior to</span><span class="v-mean">~하기 전에</span></div><div class="v-item"><span class="v-word">operating profit margin</span><span class="v-mean">영업이익률</span></div></div></div>
+</section>
+
+<section class="passage" id="p31">
+  <header class="p-head">
+    <div class="badge s-t2"><span class="b-top">T2<i></i></span><span class="b-bot">21<i>번</i></span></div>
+    <div class="p-head-text">
+      <div class="p-eyebrow s-t2">Test 2</div>
+      <h2 class="p-title">부와 건강 문제에서 인과 관계의 오류</h2>
+      <div class="kw-row"><span class="kw">wealth</span><span class="kw">health</span><span class="kw">variable</span><span class="kw">correlations</span><span class="kw">cause and effect</span></div>
+    </div>
+    <div class="p-index">31</div>
+  </header>
+  <div class="body">
+    <div class="sent"><p class="en">The wealth-health question illustrates the most irresistible thinking error made by both amateur and professional social psychologists: when two factors such as wealth and health go together, it is tempting to conclude that one causes the other.</p><p class="ko">부와 건강의 문제는 아마추어와 전문가를 막론하고 사회 심리학자가 범하는 가장 거부할 수 없는 사고 오류를 보여주는데, 즉 부와 건강처럼 두 가지 요인이 함께 나타날 때, 한 요인이 다른 요인을 유발한다고 결론짓는 것에 유혹에 끌린다는 것이다.</p></div>
+<div class="sent"><p class="en">Wealth, we might presume, somehow protects a person from health risks.</p><p class="ko">부가 사람을 건강상의 위험으로부터 어떻게든 보호한다고 우리는 추정할지도 모른다.</p></div>
+<div class="sent"><p class="en">But maybe it’s the other way around: Perhaps healthy people are more likely to succeed economically, or people who live longer have more time to accumulate wealth.</p><p class="ko">하지만 어쩌면 그 반대일 수도 있는데, 어쩌면 건강한 사람들이 경제적으로 성공할 가능성이 더 높거나, 더 오래 사는 사람들이 부를 축적할 시간이 더 많을 수도 있다.</p></div>
+<div class="sent"><p class="en">A third variable might also cause both health and wealth — for example, perhaps those of a certain race or religion are both healthier and more likely to become wealthy.</p><p class="ko">제3의 변인 또한 건강과 부를 모두 유발할 수도 있는데, 예를 들어 어쩌면 특정 인종이나 종교에 속한 사람들이 더 건강하기도 하고 부유해질 가능성이 더 높을 수도 있다.</p></div>
+<div class="sent"><p class="en">In other words, correlations indicate a relationship, but that relationship is not necessarily one of cause and effect.</p><p class="ko">다시 말해, 상관관계는 어떤 관련성을 나타내지만, 그 관련성이 반드시 원인과 결과의 관련성을 갖는 것은 아니다.</p></div>
+<div class="sent"><p class="en">Correlational research allows us to roughly predict one variable from another, but it cannot tell us whether one variable (such as wealth) causes another (such as health).</p><p class="ko">상관관계 연구는 우리가 한 변인으로부터 다른 변인을 대략 ‘예측’할 수 있게 해주지만, 한 변인(예를 들어, 부)이 다른 변인(예를 들어, 건강)을 ‘유발하는지’는 말해줄 수 없다.</p></div>
+<div class="sent"><p class="en">When two variables (let’s call them X and Y) are correlated with each other, there are three possibilities: X causes Y, Y causes X, or a third variable (Z) causes both.</p><p class="ko">두 변인(그것들을 X와 Y라고 해보자)이 서로 상관관계를 가질 때, 세 가지 가능성이 있는데, X가 Y를 유발하거나, Y가 X를 유발하거나, 아니면 세 번째 변인(Z)이 두 가지 모두를 유발하는 경우이다.</p></div>
+  </div>
+  
+  <div class="vocab"><div class="vocab-label">어휘</div><div class="vocab-grid"><div class="v-item"><span class="v-word">illustrate</span><span class="v-mean">보여주다, 설명하다</span></div><div class="v-item"><span class="v-word">factor</span><span class="v-mean">요인, 요소</span></div><div class="v-item"><span class="v-word">tempting</span><span class="v-mean">유혹에 끌리는</span></div><div class="v-item"><span class="v-word">presume</span><span class="v-mean">추정하다, 가정하다</span></div><div class="v-item"><span class="v-word">variable</span><span class="v-mean">변인, 변수</span></div><div class="v-item"><span class="v-word">indicate</span><span class="v-mean">나타내다, 보여주다</span></div><div class="v-item"><span class="v-word">irresistible</span><span class="v-mean">거부할 수 없는</span></div><div class="v-item"><span class="v-word">go together</span><span class="v-mean">함께 나타나다</span></div><div class="v-item"><span class="v-word">conclude</span><span class="v-mean">결론짓다</span></div><div class="v-item"><span class="v-word">accumulate</span><span class="v-mean">축적하다</span></div><div class="v-item"><span class="v-word">correlation</span><span class="v-mean">상관관계</span></div><div class="v-item"><span class="v-word">roughly</span><span class="v-mean">대략, 대강</span></div></div></div>
+</section>
+
+<section class="passage" id="p32">
+  <header class="p-head">
+    <div class="badge s-t2"><span class="b-top">T2<i></i></span><span class="b-bot">22<i>번</i></span></div>
+    <div class="p-head-text">
+      <div class="p-eyebrow s-t2">Test 2</div>
+      <h2 class="p-title">기술 발전에 따른 의사소통 장르의 융합</h2>
+      <div class="kw-row"><span class="kw">literacy</span><span class="kw">technology</span><span class="kw">communication</span><span class="kw">immediacy</span><span class="kw">genre features</span></div>
+    </div>
+    <div class="p-index">32</div>
+  </header>
+  <div class="body">
+    <div class="sent"><p class="en">Literacy has become an increasingly complex issue in the twenty-first century because of the development of technology.</p><p class="ko">읽고 쓰는 능력은 기술의 발달로 인해 21세기에 점점 더 복잡한 문제가 되었다.</p></div>
+<div class="sent"><p class="en">With the popularity of social media and mobile applications, written and spoken communication genres often merge and become indistinguishable.</p><p class="ko">소셜 미디어와 모바일 애플리케이션의 유행으로 인해, 문어적·구어적 의사소통 장르가 흔히 융합되어 구별할 수 없게 된다.</p></div>
+<div class="sent"><p class="en">As suggested by Caroline Tagg, text and talk merge in modern communication.</p><p class="ko">Caroline Tagg가 말했듯이, 현대 의사소통에서는 텍스트와 말이 융합된다.</p></div>
+<div class="sent"><p class="en">With the immediacy of communication enabled by technology, the distinction between formal, pre-planned written communication and the more casual, immediate spoken communication is eroded, whether in social or workplace contexts.</p><p class="ko">기술로 인해 가능해진 의사소통의 즉시성으로, 공식적이고 사전에 계획된 문어적 의사소통과 더 격 없고 즉각적인 구어적 의사소통 간의 차이가 사회적 상황에서든 직장 상황에서든 약화된다.</p></div>
+<div class="sent"><p class="en">The difference in language style between the two modes of communication has also become less conspicuous.</p><p class="ko">이 두 가지 의사소통 방식 간의 언어 스타일의 차이도 덜 뚜렷해졌다.</p></div>
+<div class="sent"><p class="en">Text messages on mobile devices and social media are basically a kind of written communication.</p><p class="ko">모바일 기기와 소셜 미디어의 문자 메시지는 기본적으로 문어적 의사소통의 한 형태이다.</p></div>
+<div class="sent"><p class="en">However, because of the immediacy of the communication, they have assumed characteristics of spoken communication, such as more casual/informal communication style, with less emphasis on planning and less compliance with typical genre features.</p><p class="ko">그러나 의사소통의 즉시성 때문에, 그것은 더 격 없고 비공식적인 의사소통 스타일 같은 구어적 의사소통의 특성을 띠게 되었는데, 그것은 계획에 주안점을 덜 두고 전형적인 장르 특징을 덜 준수한다.</p></div>
+<div class="sent"><p class="en">Features of spoken communication can often be found in these written texts which are in fact a type of textual spoken communication.</p><p class="ko">구어적 의사소통의 특징들은 사실상 텍스트로 된 구어적 의사소통의 일종인 이러한 문자 텍스트에서 흔히 발견될 수 있다.</p></div>
+  </div>
+  <p class="footnote">erode 약화시키다 · conspicuous 뚜렷한 · compliance 준수</p>
+  <div class="vocab"><div class="vocab-label">어휘</div><div class="vocab-grid"><div class="v-item"><span class="v-word">literacy</span><span class="v-mean">읽고 쓰는 능력</span></div><div class="v-item"><span class="v-word">merge</span><span class="v-mean">융합되다, 합쳐지다</span></div><div class="v-item"><span class="v-word">immediacy</span><span class="v-mean">즉시성, 신속성</span></div><div class="v-item"><span class="v-word">emphasis</span><span class="v-mean">주안점</span></div><div class="v-item"><span class="v-word">popularity</span><span class="v-mean">유행, 인기</span></div><div class="v-item"><span class="v-word">indistinguishable</span><span class="v-mean">구별할 수 없는</span></div><div class="v-item"><span class="v-word">assume</span><span class="v-mean">(성질을) 띠다</span></div><div class="v-item"><span class="v-word">typical</span><span class="v-mean">전형적인</span></div></div></div>
+</section>
+
+<section class="passage" id="p33">
+  <header class="p-head">
+    <div class="badge s-t2"><span class="b-top">T2<i></i></span><span class="b-bot">24~25<i>번</i></span></div>
+    <div class="p-head-text">
+      <div class="p-eyebrow s-t2">Test 2</div>
+      <h2 class="p-title">역사적 기록물로서의 식물</h2>
+      <div class="kw-row"><span class="kw">plants</span><span class="kw">traces</span><span class="kw">witnesses</span><span class="kw">history</span><span class="kw">slow down</span></div>
+    </div>
+    <div class="p-index">33</div>
+  </header>
+  <div class="body">
+    <div class="sent"><p class="en">The rootedness of plants, their insistence on staying in place, means that plant morphologies record biographies of encounter.</p><p class="ko">식물의 뿌리 내림, 즉 자리를 지키려는 그것들의 고집은 식물 형태가 만남의 생애사를 기록한다는 것을 의미한다.</p></div>
+<div class="sent"><p class="en">Humans, fires, diseases, weather, soils, plants, and animals can all leave traces in plant morphologies.</p><p class="ko">인간, 화재, 질병, 날씨, 토양, 식물, 동물은 모두 식물 형태에 흔적을 남길 수 있다.</p></div>
+<div class="sent"><p class="en">Long-lived trees, in particular, can be witnesses to history.</p><p class="ko">특히 수명이 긴 나무는 역사의 목격자일 수 있다.</p></div>
+<div class="sent"><p class="en">Through their capacity to live for centuries, trees can inspire people into caring for processes that stretch beyond human lifetimes.</p><p class="ko">수 세기 동안 살 수 있는 능력을 통해, 나무는 사람들에게 인간의 생애를 넘어 이어지는 과정에 신경 쓸 마음을 가지게 할 수 있다.</p></div>
+<div class="sent"><p class="en">Through their affinity for deep soils and moisture, short-lived domesticated plants have also persuaded humans to reshape landscapes, from cornfields in Iowa to wheat fields in Tuscany.</p><p class="ko">심층토와 수분을 좋아하는 성질로, 수명이 짧은 재배 식물 또한 인간으로 하여금 Iowa주의 옥수수밭에서 Tuscany의 밀밭에 이르기까지 경관을 다시 만들게끔 했다.</p></div>
+<div class="sent"><p class="en">The gardens, agricultural fields, and the terracing and drainage systems that surround us are the visible consequences of human love, dependency, and exploitation of plants.</p><p class="ko">우리를 둘러싼 정원, 농경지, 계단식 경작지 및 배수 시스템은 인간의 식물에 대한 사랑, 의존, 이용의 가시적인 결과물이다.</p></div>
+<div class="sent"><p class="en">Much of the time, we fail to notice what a plant-centered world we live in.</p><p class="ko">대부분의 시간 동안, 우리는 우리가 얼마나 식물 중심의 세계에 살고 있는지를 알아차리지 못한다.</p></div>
+<div class="sent"><p class="en">Learning to notice plant ingenuity requires us to slow down, to walk, look, and wonder, to realize that what we took for granted is much stranger than we had imagined.</p><p class="ko">식물의 독창성을 알아차리는 법을 배우기 위해서는, 속도를 늦추고, 걷고, 보고, 궁금해하며, 우리가 당연하게 여겼던 것들이 우리가 짐작했던 것보다 훨씬 더 낯설다는 것을 깨달아야 한다.</p></div>
+<div class="sent"><p class="en">The botanist Francis Hallé points out that one way to slow down and notice the strangeness of plants is through drawings of plant form: “It is as if we were visiting a distant planet and encountered a form of alien life with which we share no language — a form of life based upon principles not our own.</p><p class="ko">식물학자 Francis Hallé는 속도를 늦추고 식물의 낯섦을 알아차리는 한 가지 방법은 식물 형태 드로잉을 통해서라고 언급하는데, “그것은 마치 우리가 먼 행성을 방문하여 언어가 통하지 않는 외계 생명, 즉 우리 자신의 것이 아닌 원리에 기반한 생명 형태를 만나는 것과 같다.</p></div>
+<div class="sent"><p class="en">If we wish to understand this creature, it is best not to rush.”</p><p class="ko">이 생명체를 이해하려면, 서두르지 않는 것이 가장 좋다.”라고 말한다.</p></div>
+  </div>
+  <p class="footnote">morphology 형태, 형태학 · affinity 좋아하는 성질 · ingenuity 독창성</p>
+  <div class="vocab"><div class="vocab-label">어휘</div><div class="vocab-grid"><div class="v-item"><span class="v-word">morphology</span><span class="v-mean">형태, 형태학</span></div><div class="v-item"><span class="v-word">trace</span><span class="v-mean">흔적</span></div><div class="v-item"><span class="v-word">witness</span><span class="v-mean">목격자</span></div><div class="v-item"><span class="v-word">affinity</span><span class="v-mean">좋아하는 성질</span></div><div class="v-item"><span class="v-word">domesticated</span><span class="v-mean">재배된, 길들여진</span></div><div class="v-item"><span class="v-word">exploitation</span><span class="v-mean">이용</span></div><div class="v-item"><span class="v-word">ingenuity</span><span class="v-mean">독창성</span></div><div class="v-item"><span class="v-word">take for granted</span><span class="v-mean">당연하게 여기다</span></div><div class="v-item"><span class="v-word">distant</span><span class="v-mean">(거리가) 먼</span></div></div></div>
+</section>
+
+<section class="passage" id="p34">
+  <header class="p-head">
+    <div class="badge s-t3"><span class="b-top">T3<i></i></span><span class="b-bot">5<i>번</i></span></div>
+    <div class="p-head-text">
+      <div class="p-eyebrow s-t3">Test 3</div>
+      <h2 class="p-title">AI 채용 도구의 편향성</h2>
+      <div class="kw-row"><span class="kw">AI</span><span class="kw">screen</span><span class="kw">employability</span><span class="kw">validity</span><span class="kw">biased</span></div>
+    </div>
+    <div class="p-index">34</div>
+  </header>
+  <div class="body">
+    <div class="sent"><p class="en">There are a growing number of AI tools that companies use to screen job applicants.</p><p class="ko">기업이 입사 지원자를 선별하는 데 사용하는 AI 도구가 점점 증가하고 있다.</p></div>
+<div class="sent"><p class="en">These automated systems decide which smaller set of applicants from a large pool will reach a human hiring manager.</p><p class="ko">이러한 자동화된 시스템은 대규모 지원자 풀에서 어떤 더 작은 수로 이루어진 지원자 집단이 인사 담당자에게 도달할지를 결정한다.</p></div>
+<div class="sent"><p class="en">The AI tool analyzes video interviews for content, word choice, facial expressions, and so on, assigning each interviewee an “employability score,” which is compared to those of other applicants.</p><p class="ko">AI 도구는 영상 면접을 내용, 단어 선택, 표정 등에 대해 분석하여, 각 면접자에게 ‘고용 가능성 점수’를 부여하고, 이는 다른 지원자들의 점수와 비교된다.</p></div>
+<div class="sent"><p class="en">But the validity of these tools is dubious; in fact, there is no evidence that these scores accurately predict job performance.</p><p class="ko">그러나 이러한 도구의 타당성은 의심스러운데, 실제로 이러한 점수가 업무 성과를 정확히 예측한다는 증거는 없다.</p></div>
+<div class="sent"><p class="en">Critics worry that algorithms trained on limited data will be more likely to give higher employability scores to typical applicants who are more frequently represented in the current workforce and give lower scores to those who appear atypical because they are less frequently represented in the current workforce.</p><p class="ko">비평가들은 제한된 데이터로 훈련된 알고리즘이 현재 직원들에게서 더 빈번히 나타나는 전형적인 지원자에게 더 높은 고용 가능성 점수를 부여하고, 현재 직원들에게서 덜 빈번히 나타나기 때문에 비전형적으로 보이는 지원자에게는 더 낮은 점수를 부여할 가능성이 더 클 것이라고 우려한다.</p></div>
+<div class="sent"><p class="en">The result would be to reinforce current demographic imbalances instead of building a diverse workforce.</p><p class="ko">그 결과는 다양한 인력을 구축하는 대신 현재의 인구 통계학적 불균형을 강화할 수 있을 것이다.</p></div>
+<div class="sent"><p class="en">Put differently, these automated technological tools seem to be reproducing biased wallpaper in hiring decisions.</p><p class="ko">달리 말하면, 이러한 자동화된 기술 도구는 채용 결정에 있어 편향된 배경(환경)을 재생산하고 있는 것처럼 보인다.</p></div>
+<div class="sent"><p class="en">And, in fact, the technology may even be magnifying bias in new ways.</p><p class="ko">그리고 실상, 그 기술은 심지어 새로운 방식으로 편견을 확대하고 있을 수도 있다.</p></div>
+  </div>
+  <p class="footnote">dubious 의심스러운 · atypical 비전형적인 · demographic 인구 통계학의</p>
+  <div class="vocab"><div class="vocab-label">어휘</div><div class="vocab-grid"><div class="v-item"><span class="v-word">tool</span><span class="v-mean">도구</span></div><div class="v-item"><span class="v-word">applicant</span><span class="v-mean">지원자</span></div><div class="v-item"><span class="v-word">employability</span><span class="v-mean">고용 가능성</span></div><div class="v-item"><span class="v-word">typical</span><span class="v-mean">전형적인</span></div><div class="v-item"><span class="v-word">diverse</span><span class="v-mean">다양한</span></div><div class="v-item"><span class="v-word">magnify</span><span class="v-mean">확대하다</span></div><div class="v-item"><span class="v-word">screen</span><span class="v-mean">선별하다</span></div><div class="v-item"><span class="v-word">assign</span><span class="v-mean">부여하다</span></div><div class="v-item"><span class="v-word">validity</span><span class="v-mean">타당성</span></div><div class="v-item"><span class="v-word">reinforce</span><span class="v-mean">강화하다</span></div><div class="v-item"><span class="v-word">biased</span><span class="v-mean">편향된</span></div></div></div>
+</section>
+
+<section class="passage" id="p35">
+  <header class="p-head">
+    <div class="badge s-t3"><span class="b-top">T3<i></i></span><span class="b-bot">7<i>번</i></span></div>
+    <div class="p-head-text">
+      <div class="p-eyebrow s-t3">Test 3</div>
+      <h2 class="p-title">빅 데이터 해석 시 맥락의 중요성</h2>
+      <div class="kw-row"><span class="kw">big data</span><span class="kw">correlations</span><span class="kw">context</span><span class="kw">data literacy</span></div>
+    </div>
+    <div class="p-index">35</div>
+  </header>
+  <div class="body">
+    <div class="sent"><p class="en">As Michael Patrick Lynch observes in his book The Internet of Us, the information we derive from making correlations with big data often can be misleading unless we understand its context.</p><p class="ko">Michael Patrick Lynch이 그의 저서 'The Internet of Us'에서 말한 대로, 우리가 빅 데이터로 상관관계를 도출하여 얻은 정보는 그 맥락을 이해하지 않으면 흔히 오해하게 만들 수 있다.</p></div>
+<div class="sent"><p class="en">He cites the example of a famous video map of cultural history that was created by using a data set of births and deaths of “notable” people over the past two thousand years.</p><p class="ko">그는 지난 2천 년에 걸쳐 ‘주목할 만한’ 사람들의 출생과 사망에 대한 데이터 세트를 사용하여 만든 문화사의 유명한 영상 지도를 예로 든다.</p></div>
+<div class="sent"><p class="en">The shape and findings of the map were entirely dependent on the creators’ assumptions of their data’s parameters, including what constitutes a “notable” person.</p><p class="ko">그 지도의 형태와 결과들은 ‘주목할 만한’ 사람을 구성하는 것을 포함하여, 데이터의 매개 변수에 대한 제작자의 가정에 전적으로 좌우되었다.</p></div>
+<div class="sent"><p class="en">In other words, the answers we get are only as meaningful as the questions we frame.</p><p class="ko">다시 말해, 우리가 얻는 답은 우리가 구성하는 질문만큼만 의미가 있다.</p></div>
+<div class="sent"><p class="en">And for that, we need an understanding not just of correlations but of how and why the facts are so.</p><p class="ko">그리고 그것을 위해서는, 우리는 상관관계뿐만 아니라 사실이 어떻게 그리고 왜 그런지에 대한 이해가 필요하다.</p></div>
+<div class="sent"><p class="en">Instead of seeing strands of information, we need to view the interconnected tapestry of relationships in a system.</p><p class="ko">정보의 가닥을 보는 대신, 우리는 시스템 내에서 서로 연결된 관계들의 태피스트리를 볼 필요가 있다.</p></div>
+<div class="sent"><p class="en">Thus, it is not enough to see that “culture” spread to different geographical hotspots in a particular pattern.</p><p class="ko">따라서 ‘문화’가 특정 패턴으로 여러 지리적 중심지에 퍼졌다는 것을 확인하는 것으로는 충분하지 않다.</p></div>
+<div class="sent"><p class="en">We would need to study the social, economic, and political contexts.</p><p class="ko">우리는 사회적, 경제적, 정치적 맥락을 연구해야 할 것이다.</p></div>
+<div class="sent"><p class="en">The purpose of data literacy, then, is to give us the tools to read the digital record and also to understand when we ought to look elsewhere.</p><p class="ko">따라서 데이터 리터러시의 목적은 디지털 기록을 읽고, 또한 언제 다른 곳을 살펴봐야 하는지를 이해하는 도구를 우리에게 제공하는 데 있다.</p></div>
+  </div>
+  <p class="footnote">parameter 매개 변수, 특성값 · strand 가닥, 부분 · tapestry 태피스트리(복합적 직조물)</p>
+  <div class="vocab"><div class="vocab-label">어휘</div><div class="vocab-grid"><div class="v-item"><span class="v-word">derive</span><span class="v-mean">얻다, 끌어내다</span></div><div class="v-item"><span class="v-word">misleading</span><span class="v-mean">오해하게 만드는</span></div><div class="v-item"><span class="v-word">notable</span><span class="v-mean">주목할 만한</span></div><div class="v-item"><span class="v-word">dependent on</span><span class="v-mean">~에 좌우되는</span></div><div class="v-item"><span class="v-word">constitute</span><span class="v-mean">구성하다</span></div><div class="v-item"><span class="v-word">geographical</span><span class="v-mean">지리적인</span></div><div class="v-item"><span class="v-word">correlation</span><span class="v-mean">상관관계</span></div><div class="v-item"><span class="v-word">cite</span><span class="v-mean">(이유·예를) 들다</span></div><div class="v-item"><span class="v-word">entirely</span><span class="v-mean">전적으로, 완전히</span></div><div class="v-item"><span class="v-word">assumption</span><span class="v-mean">가정</span></div><div class="v-item"><span class="v-word">interconnected</span><span class="v-mean">서로 연결된</span></div><div class="v-item"><span class="v-word">literacy</span><span class="v-mean">리터러시, 지식[능력]</span></div></div></div>
+</section>
+
+<section class="passage" id="p36">
+  <header class="p-head">
+    <div class="badge s-t3"><span class="b-top">T3<i></i></span><span class="b-bot">13<i>번</i></span></div>
+    <div class="p-head-text">
+      <div class="p-eyebrow s-t3">Test 3</div>
+      <h2 class="p-title">인지적 부하가 창의성에 미치는 영향</h2>
+      <div class="kw-row"><span class="kw">cognitive load</span><span class="kw">creative</span><span class="kw">mental resources</span><span class="kw">originality</span></div>
+    </div>
+    <div class="p-index">36</div>
+  </header>
+  <div class="body">
+    <div class="sent"><p class="en">When people are relieved of the cognitive load imposed by their environment, they immediately become more creative, neuroscientist Moshe Bar has found.</p><p class="ko">사람들이 자신들의 환경에 의해 부과되는 인지적 부하가 완화될 때, 그들은 즉시 더 창의적이 된다는 것을 신경과학자 Moshe Bar는 발견했다.</p></div>
+<div class="sent"><p class="en">Bar, who directs the Gonda Multidisciplinary Brain Research Center at Bar-Ilan University in Israel, reports that when he taxed subjects’ mental resources as they completed a test of creative thinking, they came up with more “statistically common” (that is, conventional and commonplace) associations.</p><p class="ko">이스라엘 Bar-Ilan 대학교의 Gonda Multidisciplinary 뇌 연구 센터를 이끌고 있는 Bar는, 자신이 피험자들이 창의적 사고 테스트를 수행하는 동안 그들의 정신적 자원에 부담을 주자, 그들이 더 ‘통계적으로 일반적인’(즉, 관습적이고 평범한) 연관성을 생각해 냈다고 보고한다.</p></div>
+<div class="sent"><p class="en">In his study, Bar found that “a high mental load consistently diminished the originality and creativity” of his subjects’ responses.</p><p class="ko">자신의 연구에서, Bar는 “높은 정신적 부하는 일관되게 피험자들의 반응의 독창성과 창의성을 감소시켰다”라는 사실을 발견했다.</p></div>
+<div class="sent"><p class="en">His explanation: when our minds are otherwise occupied, we resort to mental shortcuts — convenient stereotypes, familiar assumptions, well-worn grooves.</p><p class="ko">그의 설명에 따르면, 마음이 다른 일로 바쁠 때, 우리는 정신적 지름길, 즉 편리한 고정관념, 익숙한 가정, 진부한 습관과 같은 것에 의존한다.</p></div>
+<div class="sent"><p class="en">These are the thoughts that come most readily to mind, that take the least mental energy to generate.</p><p class="ko">이러한 것들은 가장 쉽게 떠오르는, 즉 생성하는 데 가장 적은 정신 에너지를 필요로 하는 생각이다.</p></div>
+<div class="sent"><p class="en">It requires abundant cognitive resources to inhibit these stale, reflexive responses and to reach beyond them for ideas that are fresher and more original.</p><p class="ko">이러한 진부하고 반사적인 반응을 억제하고 이를 뛰어넘어 더 신선하고 독창적인 아이디어를 얻으려면 풍부한 인지적 자원이 필요하다.</p></div>
+  </div>
+  <p class="footnote">cognitive 인지적인 · groove 습관, 관례 · stale 진부한</p>
+  <div class="vocab"><div class="vocab-label">어휘</div><div class="vocab-grid"><div class="v-item"><span class="v-word">relieve</span><span class="v-mean">완화하다</span></div><div class="v-item"><span class="v-word">impose</span><span class="v-mean">부과하다</span></div><div class="v-item"><span class="v-word">tax</span><span class="v-mean">부담을 주다, 과세하다</span></div><div class="v-item"><span class="v-word">statistically</span><span class="v-mean">통계적으로</span></div><div class="v-item"><span class="v-word">commonplace</span><span class="v-mean">평범한</span></div><div class="v-item"><span class="v-word">originality</span><span class="v-mean">독창성</span></div><div class="v-item"><span class="v-word">resort to</span><span class="v-mean">~에 의존하다</span></div><div class="v-item"><span class="v-word">stereotype</span><span class="v-mean">고정관념</span></div><div class="v-item"><span class="v-word">well-worn</span><span class="v-mean">진부한</span></div><div class="v-item"><span class="v-word">inhibit</span><span class="v-mean">억제하다</span></div><div class="v-item"><span class="v-word">load</span><span class="v-mean">부하, 짐</span></div><div class="v-item"><span class="v-word">neuroscientist</span><span class="v-mean">신경과학자</span></div><div class="v-item"><span class="v-word">conventional</span><span class="v-mean">관습적인</span></div><div class="v-item"><span class="v-word">association</span><span class="v-mean">연관성</span></div><div class="v-item"><span class="v-word">occupied</span><span class="v-mean">바쁜</span></div><div class="v-item"><span class="v-word">abundant</span><span class="v-mean">풍부한</span></div><div class="v-item"><span class="v-word">reflexive</span><span class="v-mean">반사적인</span></div></div></div>
+</section>
+
+<section class="passage" id="p37">
+  <header class="p-head">
+    <div class="badge s-t3"><span class="b-top">T3<i></i></span><span class="b-bot">14<i>번</i></span></div>
+    <div class="p-head-text">
+      <div class="p-eyebrow s-t3">Test 3</div>
+      <h2 class="p-title">집단성에 근거한 도덕성</h2>
+      <div class="kw-row"><span class="kw">morality</span><span class="kw">collectivity</span><span class="kw">intervene</span><span class="kw">property</span></div>
+    </div>
+    <div class="p-index">37</div>
+  </header>
+  <div class="body">
+    <div class="sent"><p class="en">Is morality unique to human beings?</p><p class="ko">도덕성은 인간에게만 고유한 것일까?</p></div>
+<div class="sent"><p class="en">Not entirely.</p><p class="ko">꼭 그렇지는 않다.</p></div>
+<div class="sent"><p class="en">Other species seem to have some understanding of fairness, especially when one individual’s rights or wishes have been thwarted.</p><p class="ko">다른 종들은 어느 정도의 공정성에 대한 이해를 지닌 듯 보이는데, 특히 한 개체의 권리나 바람이 좌절되었을 때 그러하다.</p></div>
+<div class="sent"><p class="en">Only human beings seem to have morality based in the collectivity, however.</p><p class="ko">그러나 오직 인간만이 집단성에 근거한 도덕성을 지닌 것으로 보인다.</p></div>
+<div class="sent"><p class="en">As social psychologist Jonathan Haidt pointed out, only human beings show “widespread third party norm enforcement.”</p><p class="ko">사회심리학자 Jonathan Haidt가 지적했듯이, 인간만이 ‘광범위한 제삼자 규범 집행’을 보인다.</p></div>
+<div class="sent"><p class="en">That is, people will expend their own or community resources to fight immorality even if they were not themselves the victims.</p><p class="ko">즉, 사람들은 자신이 피해자가 아니었더라도 비도덕성에 맞서 싸우기 위해 자기의 자원이나 공동체의 자원을 쓸 것이다.</p></div>
+<div class="sent"><p class="en">They seem to recognize that maintaining morality is a generally good thing even when they are not directly affected.</p><p class="ko">그들은 자신이 직접적으로 영향받지 않더라도 도덕성을 유지하는 것이 일반적으로 좋은 일임을 인식하는 듯하다.</p></div>
+<div class="sent"><p class="en">No other animal does this.</p><p class="ko">어떤 다른 동물도 이렇게 하지 않는다.</p></div>
+<div class="sent"><p class="en">If one dog steals a bone from another dog, the loser may protest and may even be said to have some moral sense that the stealing was wrong.</p><p class="ko">만약 어떤 개가 다른 개에게서 뼈를 훔치면, 뼈를 빼앗긴 개는 항의할 수 있고, 심지어 그 도둑질이 잘못되었다고 하는 도덕적 감각을 어느 정도 가지고 있다고도 할 수 있다.</p></div>
+<div class="sent"><p class="en">But you will not see a third dog intervene to force the first dog to return the bone to the second.</p><p class="ko">그러나 여러분은 세 번째 개가 개입하여 첫 번째 개에게 그 뼈를 두 번째 개에게 돌려주라고 강요하는 것을 보지 못할 것이다.</p></div>
+<div class="sent"><p class="en">Only cultural animals use morality as a property of the larger society.</p><p class="ko">오직 문화적 동물만이 더 큰 사회의 속성으로서 도덕성을 활용한다.</p></div>
+  </div>
+  <p class="footnote">thwart 좌절시키다</p>
+  <div class="vocab"><div class="vocab-label">어휘</div><div class="vocab-grid"><div class="v-item"><span class="v-word">morality</span><span class="v-mean">도덕성</span></div><div class="v-item"><span class="v-word">widespread</span><span class="v-mean">광범위한</span></div><div class="v-item"><span class="v-word">enforcement</span><span class="v-mean">집행, 시행</span></div><div class="v-item"><span class="v-word">protest</span><span class="v-mean">항의하다, 저항하다</span></div><div class="v-item"><span class="v-word">property</span><span class="v-mean">(고유의) 속성, 특성</span></div><div class="v-item"><span class="v-word">fairness</span><span class="v-mean">공정성</span></div><div class="v-item"><span class="v-word">norm</span><span class="v-mean">규범</span></div><div class="v-item"><span class="v-word">expend</span><span class="v-mean">쓰다, 들이다</span></div><div class="v-item"><span class="v-word">intervene</span><span class="v-mean">개입하다</span></div></div></div>
+</section>
+
+<section class="passage" id="p38">
+  <header class="p-head">
+    <div class="badge s-t3"><span class="b-top">T3<i></i></span><span class="b-bot">17<i>번</i></span></div>
+    <div class="p-head-text">
+      <div class="p-eyebrow s-t3">Test 3</div>
+      <h2 class="p-title">기본 욕구의 보편성</h2>
+      <div class="kw-row"><span class="kw">basic needs</span><span class="kw">generalizability</span><span class="kw">need satisfactions</span><span class="kw">need frustrations</span><span class="kw">wellness</span></div>
+    </div>
+    <div class="p-index">38</div>
+  </header>
+  <div class="body">
+    <div class="sent"><p class="en">The claim that there are basic needs that are inherent and universal features of the psyche requires, first and foremost, evidence of the generalizability of those needs across individuals and cultures.</p><p class="ko">마음의 선천적이고 보편적인 특성인 기본 욕구가 존재한다고 주장하려면, 무엇보다 먼저, 개인과 문화 전반에 걸쳐 그러한 욕구가 일반화될 수 있다는 증거가 있어야 한다.</p></div>
+<div class="sent"><p class="en">It does not, however, depend on the claim that all individuals or cultural groups will equally value, satisfy, or recognize needs or that all individuals are equally well equipped to attain need fulfillments.</p><p class="ko">그러나 그것은 모든 개인이나 문화 집단이 욕구를 똑같이 중요하게 여기거나, 충족하거나, 인식할 것이라는 주장, 또는 모든 개인이 욕구 충족을 달성하도록 똑같이 잘 준비되어 있다는 주장에 의존하지는 않는다.</p></div>
+<div class="sent"><p class="en">The vehicles through which psychological needs are expressed and satisfied differ at different ages and in different cultures and societies, and yet across these contextualizing variables, their functional necessity is unchanging.</p><p class="ko">심리적 욕구가 표현되고 충족되는 수단은 연령대마다 다르고 서로 다른 문화와 사회에 따라 다르지만, 이러한 맥락과 관련된 변수들 전반에 걸쳐 그것의 기능적 필수성은 변하지 않는다.</p></div>
+<div class="sent"><p class="en">This conceptualization has been supported in various ways.</p><p class="ko">이러한 개념적 해석은 다양한 방식으로 입증되어 왔다.</p></div>
+<div class="sent"><p class="en">For example, recently Chen, Vansteenkiste, and colleagues measured basic need satisfactions and need frustrations in multiple cultures, as well as differences in desires for these satisfactions.</p><p class="ko">예를 들어, 최근 Chen, Vansteenkiste, 그리고 그들의 동료들은 여러 문화권에서 기본 욕구 충족과 욕구 좌절을, 그리고 이러한 충족에 대한 욕망의 차이점을 측정했다.</p></div>
+<div class="sent"><p class="en">As expected, they demonstrated that the need variables predict important wellness outcomes across cultures.</p><p class="ko">예상했던 대로, 그들은 욕구 변인이 문화 전반에 걸쳐 중요한 웰니스 결과를 예측한다는 것을 보여주었다.</p></div>
+<div class="sent"><p class="en">More relevant here was that they also showed that desires for these need satisfactions did not moderate these relations with wellness; desired or not, need satisfactions mattered.</p><p class="ko">여기서 더 의의가 있는 것은, 그들이 또한 이러한 욕구 충족에 대한 욕망이 이러한 웰니스와의 관계를 완화하지 않았다는 것을 보여줬다는 점인데, 즉 욕구 충족은 원하든 원하지 않든 중요했다.</p></div>
+  </div>
+  <p class="footnote">psyche 마음 · moderate 완화하다</p>
+  <div class="vocab"><div class="vocab-label">어휘</div><div class="vocab-grid"><div class="v-item"><span class="v-word">inherent</span><span class="v-mean">선천적인, 타고난</span></div><div class="v-item"><span class="v-word">generalizability</span><span class="v-mean">일반화 가능성</span></div><div class="v-item"><span class="v-word">fulfillment</span><span class="v-mean">충족</span></div><div class="v-item"><span class="v-word">contextualize</span><span class="v-mean">맥락과 관련짓다</span></div><div class="v-item"><span class="v-word">conceptualization</span><span class="v-mean">개념적 해석</span></div><div class="v-item"><span class="v-word">universal</span><span class="v-mean">보편적인</span></div><div class="v-item"><span class="v-word">attain</span><span class="v-mean">달성하다</span></div><div class="v-item"><span class="v-word">vehicle</span><span class="v-mean">수단</span></div><div class="v-item"><span class="v-word">variable</span><span class="v-mean">변수</span></div><div class="v-item"><span class="v-word">frustration</span><span class="v-mean">좌절</span></div><div class="v-item"><span class="v-word">relevant</span><span class="v-mean">의의가 있는</span></div></div></div>
+</section>
+
+<section class="passage" id="p39">
+  <header class="p-head">
+    <div class="badge s-t3"><span class="b-top">T3<i></i></span><span class="b-bot">20<i>번</i></span></div>
+    <div class="p-head-text">
+      <div class="p-eyebrow s-t3">Test 3</div>
+      <h2 class="p-title">개인 데이터 수집의 문제점</h2>
+      <div class="kw-row"><span class="kw">nothing to hide</span><span class="kw">social media</span><span class="kw">personal data</span><span class="kw">users</span><span class="kw">psychological tricks</span></div>
+    </div>
+    <div class="p-index">39</div>
+  </header>
+  <div class="body">
+    <div class="sent"><p class="en">The phrase “I have nothing to hide” has become popular in discussions about social media companies that collect all of the personal data they can get their hands on.</p><p class="ko">‘나는 숨길 것이 없다’라는 문구는 손에 넣을 수 있는 모든 개인 데이터를 수집하는 소셜 미디어 회사에 대한 논의에서 널리 사용하게 되었다.</p></div>
+<div class="sent"><p class="en">You might hear it from users who prefer to pay with their data, not with their money.</p><p class="ko">여러분은 돈이 아닌 자신의 데이터로 대가를 지불하는 것을 선호하는 사용자들에게서 이 말을 들을 수도 있다.</p></div>
+<div class="sent"><p class="en">And the phrase could well hold true for those of us who live uneventful lives without any serious health issues, have never made any potential enemies, and wouldn’t speak up on civil rights denied by a government.</p><p class="ko">그리고 그 문구는 어떤 심각한 건강 문제없이 평온한 삶을 살고, 어떤 잠재적 적도 만든 적이 없으며, 정부에 의해 거부된 시민권에 대해 목소리를 내지 않을 우리 중 그런 사람들에게는 충분히 진실일 수 있다.</p></div>
+<div class="sent"><p class="en">Yet the issue is not about hiding or the freedom to post pictures of adorable kittens at no cost.</p><p class="ko">하지만 이 문제는 숨기는 것 혹은 사랑스러운 새끼고양이 사진을 무료로 게시할 수 있는 자유에 관한 것이 아니다.</p></div>
+<div class="sent"><p class="en">Tech companies don’t care whether or not you have something to hide.</p><p class="ko">기술 회사는 여러분이 숨길 것이 있는지 여부를 신경 쓰지 않는다.</p></div>
+<div class="sent"><p class="en">Rather, because you don’t spend any money for their services, they have to employ psychological tricks to get you to spend as much time as possible on their apps.</p><p class="ko">오히려, 여러분이 그들의 서비스를 위해 돈을 지불하지 않기 때문에, 그들은 여러분이 그들의 앱에 최대한 많은 시간을 보내도록 하기 위해 심리적 전략을 이용해야 한다.</p></div>
+<div class="sent"><p class="en">You are not the customer; the customers are the advertisers who pay tech companies to grab your attention.</p><p class="ko">여러분이 고객이 아니라, 고객은 여러분의 관심을 붙잡기 위해 기술 회사에 돈을 지불하는 광고주다.</p></div>
+<div class="sent"><p class="en">Many of us have become glued to our smartphones, find hardly any time for anything else, and eagerly await another dopamine shot via each new ‘like’.</p><p class="ko">우리 중 많은 사람이 스마트폰에 딱 달라붙어 있게 되었고, 다른 일을 할 시간이 거의 없으며, 각각의 새로운 ‘좋아요’를 통해 또 다른 도파민 주사를 간절히 기다린다.</p></div>
+  </div>
+  <p class="footnote">adorable 사랑스러운 · dopamine 도파민</p>
+  <div class="vocab"><div class="vocab-label">어휘</div><div class="vocab-grid"><div class="v-item"><span class="v-word">get one’s hands on</span><span class="v-mean">~을 손에 넣다</span></div><div class="v-item"><span class="v-word">uneventful</span><span class="v-mean">(무사)평온한</span></div><div class="v-item"><span class="v-word">civil right</span><span class="v-mean">시민권</span></div><div class="v-item"><span class="v-word">kitten</span><span class="v-mean">새끼고양이</span></div><div class="v-item"><span class="v-word">employ</span><span class="v-mean">이용하다, 쓰다</span></div><div class="v-item"><span class="v-word">trick</span><span class="v-mean">전략, 속임수</span></div><div class="v-item"><span class="v-word">hardly ~</span><span class="v-mean">거의 ~ 않다</span></div><div class="v-item"><span class="v-word">hold true</span><span class="v-mean">진실이다, 딱 들어맞다</span></div><div class="v-item"><span class="v-word">potential</span><span class="v-mean">잠재적인</span></div><div class="v-item"><span class="v-word">deny</span><span class="v-mean">거부하다, 부인하다</span></div><div class="v-item"><span class="v-word">at no cost</span><span class="v-mean">무료로</span></div><div class="v-item"><span class="v-word">psychological</span><span class="v-mean">심리적인</span></div><div class="v-item"><span class="v-word">glue</span><span class="v-mean">달라붙게 하다</span></div><div class="v-item"><span class="v-word">eagerly</span><span class="v-mean">간절히</span></div></div></div>
+</section>
+
+<section class="passage" id="p40">
+  <header class="p-head">
+    <div class="badge s-t3"><span class="b-top">T3<i></i></span><span class="b-bot">24~25<i>번</i></span></div>
+    <div class="p-head-text">
+      <div class="p-eyebrow s-t3">Test 3</div>
+      <h2 class="p-title">초인플레이션이 발생하고 통제되는 방식</h2>
+      <div class="kw-row"><span class="kw">hyperinflation</span><span class="kw">self-reinforcing spiral</span><span class="kw">inflation</span><span class="kw">wage-price spiral</span></div>
+    </div>
+    <div class="p-index">40</div>
+  </header>
+  <div class="body">
+    <div class="sent"><p class="en">Typically, hyperinflation begins because the authorities don’t have enough money to respond to an unusual situation — say, to pay for a war, or keep paying civil servants’ salaries during a social and economic upheaval that makes it hard to collect enough taxes — so they see no option but to print money and keep on printing.</p><p class="ko">일반적으로, 초인플레이션은 당국이 이례적인 상황에 대응할, 예컨대 전쟁 비용을 충당하거나, 세금을 충분히 걷기 어렵게 하는 사회·경제적 격변 속에서 공무원 급여를 계속 지급해야 하는 상황에 대응할 돈이 부족하기 때문에 시작되며, 그래서 결국 돈을 찍어 내고 또 찍어 내는 것 외에는 다른 선택지가 없게 된다.</p></div>
+<div class="sent"><p class="en">The trouble is that while governments can create money out of thin air, getting people to accept the money as payment for their services is another matter altogether.</p><p class="ko">어려운 점은 정부가 난데없이 돈을 찍어 낼 수는 있지만, 사람들이 그 돈을 자신들의 서비스에 대한 대가로 받아들이게 하는 것은 전혀 다른 문제라는 것이다.</p></div>
+<div class="sent"><p class="en">As the printing presses churn out more and more money with no end in sight, the amount of cash chasing any particular product on the shelf will rise and rise.</p><p class="ko">인쇄기가 끝이 보이지 않도록 점점 더 대량으로 많은 돈을 찍어 내면, 선반 위의 특정 상품을 쫓아다니는 현금의 양도 점점 더 늘어날 것이다.</p></div>
+<div class="sent"><p class="en">So will prices, inevitably, and then a self-reinforcing spiral sets in: people naturally expect prices to increase further and further, so they demand ever-higher wages.</p><p class="ko">불가피하게 물가도 점점 상승할 것이고, 그런 다음 자기 강화적 악순환이 시작되는데, 사람들은 자연스럽게 물가가 점점 더 오를 것으로 예상해서, 그들은 더 높은 임금을 요구하게 된다.</p></div>
+<div class="sent"><p class="en">Pretty soon, the situation is out of control.</p><p class="ko">얼마 지나지 않아, 상황은 통제 불능이 된다.</p></div>
+<div class="sent"><p class="en">Not only do prices keep rising, but the rate at which they keep rising is also going up — inflation accelerates.</p><p class="ko">물가가 계속 오를 뿐만 아니라, 물가가 오르는 속도도 점점 빨라져서, 인플레이션이 가속화된다.</p></div>
+<div class="sent"><p class="en">In principle, certainly, a similar “wage-price spiral” can take hold at moderate levels of inflation in an economy that hasn’t just experienced a hugely stressful event such as a war or a revolution.</p><p class="ko">이론적으로는, 분명히, 유사한 ‘임금-물가 악순환’이 전쟁이나 혁명과 같이 엄청나게 스트레스를 주는 사건을 최근 경험한 적이 없는 경제에서 적당한 수준의 인플레이션에서 자리 잡을 수 있다.</p></div>
+<div class="sent"><p class="en">But history shows that it doesn’t tend to happen.</p><p class="ko">하지만 역사는 그것이 보통 일어나지 않는다는 것을 보여준다.</p></div>
+<div class="sent"><p class="en">Some wealthy countries experienced what looks like a wage-price spiral in the 1970s, in which a combination of oil price increases and relaxed monetary policy led to annual inflation in double digits, sometimes even more than 20 percent.</p><p class="ko">일부 부유한 국가에서는 1970년대에 임금-물가 악순환으로 보이는 것을 경험했는데, 그때 유가 상승과 완화적인 통화 정책의 조합이 두 자릿수의 연간 인플레이션을 초래해, 때때로 20%를 훨씬 넘었다.</p></div>
+  </div>
+  
+  <div class="vocab"><div class="vocab-label">어휘</div><div class="vocab-grid"><div class="v-item"><span class="v-word">authorities</span><span class="v-mean">당국</span></div><div class="v-item"><span class="v-word">civil servant</span><span class="v-mean">공무원</span></div><div class="v-item"><span class="v-word">upheaval</span><span class="v-mean">격변</span></div><div class="v-item"><span class="v-word">out of thin air</span><span class="v-mean">난데없이</span></div><div class="v-item"><span class="v-word">churn out</span><span class="v-mean">대량으로 찍어 내다</span></div><div class="v-item"><span class="v-word">self-reinforcing spiral</span><span class="v-mean">자기 강화적 악순환</span></div><div class="v-item"><span class="v-word">set in</span><span class="v-mean">시작되다</span></div><div class="v-item"><span class="v-word">accelerate</span><span class="v-mean">가속화되다</span></div><div class="v-item"><span class="v-word">take hold</span><span class="v-mean">자리 잡다</span></div><div class="v-item"><span class="v-word">moderate</span><span class="v-mean">적당한</span></div><div class="v-item"><span class="v-word">monetary policy</span><span class="v-mean">통화 정책</span></div><div class="v-item"><span class="v-word">double digits</span><span class="v-mean">두 자릿수</span></div></div></div>
+</section>
+
+  <footer>한 문장씩 읽고, 우측 해석으로 확인하기 · 2027 EBS 수능특강 영어</footer>
+
+</div>
+</body>
+</html>
